@@ -1,0 +1,51 @@
+name: Cross-platform install
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15, macos-15-intel, windows-2022, windows-11-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      SHIYUN_SOURCE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}
+      SHIYUN_NO_START: '1'
+      SHIYUN_NO_OPEN: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install from an empty directory (macOS / Linux)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          export SHIYUN_HOME="$RUNNER_TEMP/诗云 clean install"
+          echo "SHIYUN_HOME=$SHIYUN_HOME" >> "$GITHUB_ENV"
+          sh install.sh
+      - name: Install from an empty directory (Windows PowerShell 5.1)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $env:SHIYUN_HOME = Join-Path $env:RUNNER_TEMP '诗云 clean install'
+          "SHIYUN_HOME=$env:SHIYUN_HOME" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          & .\install.ps1
+      - name: Repeat installation and test model interfaces (macOS / Linux)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          sh install.sh
+          "$SHIYUN_HOME/releases/1.0.0/.venv/bin/python" -X utf8 -m unittest discover -s tests -v
+      - name: Repeat installation and test model interfaces (Windows)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          & .\install.ps1
+          & "$env:SHIYUN_HOME\releases\1.0.0\.venv\Scripts\python.exe" -X utf8 -m unittest discover -s tests -v
+          if ($LASTEXITCODE -ne 0) { throw 'Tests failed.' }

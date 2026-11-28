@@ -48,8 +48,12 @@ def main():
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--no-open", action="store_true")
     args = parser.parse_args()
+    if not 0 <= args.port <= 65535:
+        parser.error("端口必须在 0 到 65535 之间（0 表示自动选择空闲端口）。")
+    if not Path(args.checkpoint).is_file():
+        parser.exit(1, "缺少模型权重。请先运行仓库 README 中的一行安装命令。\n")
     url = f"http://127.0.0.1:{args.port}/"
-    if existing_application(url, args.checkpoint, args.device):
+    if args.port and existing_application(url, args.checkpoint, args.device):
         print(f"诗云已经运行，打开现有应用：{url}", flush=True)
         if not args.no_open:
             webbrowser.open(url)
@@ -81,9 +85,9 @@ def main():
 
         def do_GET(self):
             if self.path == "/":
-                cloud = json.loads((ROOT / "results/demo_cloud.json").read_text())
+                cloud = json.loads((ROOT / "results/demo_cloud.json").read_text(encoding="utf-8"))
                 payload = json.dumps(cloud, ensure_ascii=False).replace("</", "<\\/")
-                html = (ROOT / "web/index.html").read_text().replace("__SHIYUN_CLOUD__", payload)
+                html = (ROOT / "web/index.html").read_text(encoding="utf-8").replace("__SHIYUN_CLOUD__", payload)
                 self.respond(200, html.encode(), "text/html; charset=utf-8")
             elif self.path == "/api/status":
                 self.respond(200, {"application": "shiyun", "model_sha256": generator.model_sha256,
@@ -146,12 +150,16 @@ def main():
         server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     except OSError as error:
         parser.exit(1, f"诗云未能启动：{error}。请检查 {args.port} 端口是否被其他应用使用。\n")
+    args.port = server.server_port
+    url = f"http://127.0.0.1:{args.port}/"
     print(f"诗云已启动：{url}", flush=True)
     if not args.no_open:
         webbrowser.open(url)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
+        pass
+    finally:
         server.server_close()
 
 

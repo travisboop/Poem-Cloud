@@ -6,7 +6,25 @@
 - **从原诗生成变体**：输入原诗和随机种子或矩阵，在保留部分原文的同时生成相近的新诗。
 - **逐代生成诗云**：记录每首诗的父节点、生成参数和随机种子，浏览诗歌之间的谱系关系。
 
-仓库包含源码、已执行的 Notebook、离线展示、训练记录和评估结果。模型权重与完整训练语料未包含在仓库中；离线阅读无需安装依赖，生成新诗需要准备权重。
+仓库包含源码、已执行的 Notebook、离线展示、训练记录和评估结果。已训练模型通过 GitHub Release 提供，一行安装会自动下载。
+
+## 一行安装完整交互网页
+
+**macOS / Linux：**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/travisboop/Poem-Cloud/main/install.sh | sh
+```
+
+**Windows（PowerShell）：**
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/travisboop/Poem-Cloud/main/install.ps1 | iex"
+```
+
+自动安装独立运行环境、下载并校验模型，完成真实写诗测试后打开网页。无需预装 Python、Git 或 GPU；首次安装完成后可离线使用。支持 Apple/Intel Mac、x64/ARM64 Linux 和 Windows；Windows ARM 使用 x64 仿真。
+
+运行时保留终端窗口，按 `Ctrl+C` 停止服务。下次运行安装目录中的「启动诗云」文件即可。安装位置、离线启动和故障处理见 [一行安装说明](docs/一行安装.md)。
 
 ## 阅读与体验
 
@@ -15,7 +33,7 @@
 - [诗云展示](诗云展示.html)：下载后在浏览器中打开，浏览默认 40 首诗及父子关系。
 - [启动诗云.command](启动诗云.command)：Mac 双击启动本地模型，提供“写诗”和“生成诗云”两个入口。
 
-## 本地运行
+## 从源码运行
 
 需要 Python 3.11 或 3.12。先取得项目并安装依赖：
 
@@ -29,7 +47,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-按 [模型说明](models/README.md) 准备 `models/shiyun.pt` 后启动：
+从 [模型 Release](https://github.com/travisboop/Poem-Cloud/releases/tag/models-v1) 下载 `shiyun.pt` 放入 `models/`，按 [模型说明](models/README.md) 校验后启动：
 
 ```sh
 python app.py
@@ -77,6 +95,8 @@ print(generator.generate(rows=4, width=5, fixed=fixed, seed=47))
 
 ```text
 app.py / web/          本地应用与网页
+install.sh / .ps1      macOS、Linux、Windows 的一行安装入口
+requirements-runtime.txt 网页推理依赖（不含训练与 notebook 工具）
 shiyun/                模型、约束生成、诗云谱系
 scripts/               数据准备、训练、评估、notebook 构建和校验
 tests/                 现有模型与生成接口测试

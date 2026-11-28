@@ -1,22 +1,26 @@
 {
   "edition": "Poem Cloud",
-  "created_at": "2026-11-28T09:57:59.381718+00:00",
+  "created_at": "2026-11-28T10:14:23.660964+00:00",
   "files": {
     ".gitattributes": {
       "bytes": 93,
       "sha256": "e344030555cf9b4b069aa18ede955689f9cadfba78f8ae6b84facb8f98abb8cd"
+    },
+    ".github/workflows/install.yml": {
+      "bytes": 1794,
+      "sha256": "11783b31312399b5a1c3dc42724d682c2dbffc199b053308326f2d390ac969ff"
     },
     ".gitignore": {
       "bytes": 403,
       "sha256": "11ec1d6cc830389d0867fe3af9addd967745cfaf2b7eaf3a28070cc1b7a52dbf"
     },
     "README.md": {
-      "bytes": 5658,
-      "sha256": "2f51cc6132e1d1426104b2931ba9e4d2fe2f81c1c9223eb4a12ca42955f6232c"
+      "bytes": 6692,
+      "sha256": "1f8452e4c5082f3bbf1b56d78bf1bf3886425a67eacebbe43946c11818b6a7b6"
     },
     "app.py": {
-      "bytes": 7313,
-      "sha256": "01f433ed0bab9d5a99730e4b233df5721934014e4c47e52f9a15c0758919d886"
+      "bytes": 7746,
+      "sha256": "01e8ece9d62237ebed9d2b69c562d33f6cf7581a1b699dcf1597d302beb17cc3"
     },
     "configs/effective/lstm.benchmark.json": {
       "bytes": 910,
@@ -86,13 +90,29 @@
       "bytes": 54455,
       "sha256": "ea6baa1c5e5779b0fd571721cc7efc6d2a39b4b685144408af4a944d7083cf4a"
     },
+    "docs/一行安装.md": {
+      "bytes": 4279,
+      "sha256": "45d562f2cd5b466d5801c172d299cd511bd6360fbeb473fd10a04494bcb0aeaa"
+    },
     "docs/复现说明.md": {
       "bytes": 2945,
       "sha256": "82dc9a9c309e43ab3d768a24dd6366a75de0c588aa3b0d422683d29c7641b844"
     },
+    "install-manifest.json": {
+      "bytes": 1573,
+      "sha256": "e1da41751969b0c6809a4e4ea9f7522776fddc61af7f53388b2b1bd0df241f6e"
+    },
+    "install.ps1": {
+      "bytes": 2464,
+      "sha256": "601f1522544a359bb091dbe72301e8f9ba137d2a3bfc5a53d853f7de0f074621"
+    },
+    "install.sh": {
+      "bytes": 2206,
+      "sha256": "7036a5e36b45e676f393f2ab1fd64598889f6d5ee90e259f91afce84543fbcbc"
+    },
     "models/README.md": {
-      "bytes": 1366,
-      "sha256": "f47085e627e5674f08c82330bb5844df147d044911f315063164fbc74b309aa0"
+      "bytes": 1727,
+      "sha256": "b7f0637296beee287373a52c4a5de498366f0f3ac2697910ba7e8806f353fe0c"
     },
     "models/manifest.json": {
       "bytes": 638,
@@ -138,9 +158,13 @@
       "bytes": 1201,
       "sha256": "728f785afd74b34968e31f14cc4b6629667f60663b46b9bc421e175f836907eb"
     },
+    "requirements-runtime.txt": {
+      "bytes": 277,
+      "sha256": "d791449a7709316247b86876ae3af48ea9c50db52cf6466996f6777289f8eecc"
+    },
     "requirements.txt": {
-      "bytes": 150,
-      "sha256": "0586442dd7f719be895f94c5bd938b2ad0c7184c57c13ae876e9468f3f0b98a8"
+      "bytes": 115,
+      "sha256": "5c1fe4325be243b9f4cdcf049fb1bd1e059999548a1cdd7d2427c562441af415"
     },
     "results/demo_cloud.json": {
       "bytes": 70137,
@@ -326,6 +350,10 @@
       "bytes": 3550,
       "sha256": "e0900e733292261065690a1c379b22d5576958bfb135df436549146d75e89f49"
     },
+    "scripts/build_install_manifest.py": {
+      "bytes": 768,
+      "sha256": "e2b6df998837d4495e404754076119e2b6f0b5aeaac4a10a24008f9bc39f484a"
+    },
     "scripts/build_notebook.py": {
       "bytes": 20658,
       "sha256": "cb30a3ec247464309d1cb802eec67ff6b7ffbf2b2deecc15c63ce15ffe8c5421"
@@ -354,6 +382,10 @@
       "bytes": 1377,
       "sha256": "a9abd285a1ce602868c287d5b080a0ab419dbaa44e02c6047efaa018df4beab6"
     },
+    "scripts/install.py": {
+      "bytes": 9683,
+      "sha256": "9838ebe7107b8ddd7b39a4cddfc396ed54851bf751fe8dce74aca4e0528f8e1d"
+    },
     "scripts/latent_diagnostics.py": {
       "bytes": 2332,
       "sha256": "5da7e4f58c1899ddcb3aa77cd2cdf58ac44f6f5b38684085451e356279f54096"
@@ -369,6 +401,10 @@
     "scripts/replay_cloud.py": {
       "bytes": 2025,
       "sha256": "76bb89cc33d242ee3316ad21505b5ebc9a466614815745e30970e3440ce5b49e"
+    },
+    "scripts/smoke_test.py": {
+      "bytes": 4656,
+      "sha256": "7a04f34910ca01f6f1dab144dba256b2d4a8ed4ecbcdb2e5eafb7bd396413b28"
     },
     "scripts/train.py": {
       "bytes": 10797,
@@ -391,8 +427,8 @@
       "sha256": "2e10a10171841ece8421444e17f06c8d5073d2d5cbc0248dfa99c6168c73f8fe"
     },
     "shiyun/generate.py": {
-      "bytes": 21978,
-      "sha256": "468af4dfe9787c108c12b180de8727cf06faa3d662092b12aa05d7a951ae3971"
+      "bytes": 21994,
+      "sha256": "6c99528a344a45fbf88cceb20e2211c300707edb8a45ff28e14d7b84ae96bc2a"
     },
     "shiyun/model.py": {
       "bytes": 12466,
@@ -406,13 +442,17 @@
       "bytes": 7794,
       "sha256": "d83b5b54a4c6320538ea9d6306f5132944799ca9e08bcaa03122a1896ce23295"
     },
+    "tests/test_install.py": {
+      "bytes": 3319,
+      "sha256": "ea562d8efe80a47069f938403d2d0b78ce4f11f4d336e67879be2bd76e1e479d"
+    },
     "tests/test_model.py": {
       "bytes": 3318,
       "sha256": "1b9ce8c8f9b905fcf266538bca580a4ef9382c168469a6d01c8c70b4d8ff2989"
     },
     "web/index.html": {
-      "bytes": 25183,
-      "sha256": "a85a3d4a1defb0f86dd9b53ae43dfcc1e25711dfb0eb998013553063fc23cfca"
+      "bytes": 25226,
+      "sha256": "32ece437239fa020c51e0b20be38a95b222a7aa3b8a377f9e87117858a9c63ad"
     },
     "启动诗云.command": {
       "bytes": 1101,

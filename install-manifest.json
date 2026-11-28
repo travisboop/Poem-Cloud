@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "app.py": {
+      "bytes": 7746,
+      "sha256": "01e8ece9d62237ebed9d2b69c562d33f6cf7581a1b699dcf1597d302beb17cc3"
+    },
+    "web/index.html": {
+      "bytes": 25226,
+      "sha256": "32ece437239fa020c51e0b20be38a95b222a7aa3b8a377f9e87117858a9c63ad"
+    },
+    "results/demo_cloud.json": {
+      "bytes": 70137,
+      "sha256": "95406cb1c25c3b9ac4df3640b5da717021a0126d7841dc254b642b571ebd7c00"
+    },
+    "models/manifest.json": {
+      "bytes": 638,
+      "sha256": "d66f07c04a0f4047bdefd3b4192b6b923e58080cade3c6bd4749ff7e74803474"
+    },
+    "models/shiyun.mutation.json": {
+      "bytes": 347,
+      "sha256": "4af2a870c313a37b33c965dbffb4f1c7360edd9aa7a0e56545d2a10ea3f7dbc0"
+    },
+    "requirements-runtime.txt": {
+      "bytes": 277,
+      "sha256": "d791449a7709316247b86876ae3af48ea9c50db52cf6466996f6777289f8eecc"
+    },
+    "scripts/smoke_test.py": {
+      "bytes": 4656,
+      "sha256": "7a04f34910ca01f6f1dab144dba256b2d4a8ed4ecbcdb2e5eafb7bd396413b28"
+    },
+    "shiyun/__init__.py": {
+      "bytes": 98,
+      "sha256": "1c1a81a9bfd76977e90c375460143fc3e0df7efa943cfab431329b373b0f39ec"
+    },
+    "shiyun/model.py": {
+      "bytes": 12466,
+      "sha256": "840256a1abd6a900042ccd56bf3f4f004950b6f11b24b6df3c35ad35de2bb00b"
+    },
+    "shiyun/generate.py": {
+      "bytes": 21994,
+      "sha256": "6c99528a344a45fbf88cceb20e2211c300707edb8a45ff28e14d7b84ae96bc2a"
+    },
+    "shiyun/cloud.py": {
+      "bytes": 4849,
+      "sha256": "a752d320c8f8617581845db57d54777a3885e6b87d2320a5aaf36be2aa5ff689"
+    }
+  }
+}

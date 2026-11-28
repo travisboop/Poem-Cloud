@@ -91,7 +91,7 @@ class PoemGenerator:
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         configuration = path.with_suffix(".mutation.json")
         if configuration.exists():
-            saved = json.loads(configuration.read_text())
+            saved = json.loads(configuration.read_text(encoding="utf-8"))
             if saved["model_sha256"] != digest:
                 raise ValueError("变异配置与模型哈希不一致。")
             if saved.get("mutation_algorithm", cls.mutation_algorithm) != cls.mutation_algorithm:

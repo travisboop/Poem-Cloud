@@ -1,6 +1,4 @@
-torch==2.6.0
-numpy>=1.26,<2
-opencc-python-reimplemented==0.1.7
+-r requirements-runtime.txt
 matplotlib>=3.8,<4
 nbformat>=5.10,<6
 nbclient>=0.10,<1

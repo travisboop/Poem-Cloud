@@ -1,6 +1,8 @@
 # 模型文件
 
-本目录保留模型参数和 SHA-256 清单，不包含 `.pt` 权重。当前仓库尚未提供预训练权重下载资源。运行应用可导入已有权重，或按 [复现说明](../docs/复现说明.md) 自行训练。
+本目录保留模型参数和 SHA-256 清单，已训练的 `shiyun.pt` 发布在 [models-v1 Release](https://github.com/travisboop/Poem-Cloud/releases/tag/models-v1)。[一行安装](../docs/一行安装.md) 会自动下载并校验它，无需重新训练。
+
+手动运行源码时，将 Release 中的 `shiyun.pt` 下载到本目录后运行 `python scripts/verify_files.py` 校验。文件大小为 31,324,822 字节，SHA-256 为 `bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f`。对照模型不用于网页推理，仍按下方说明从原实验目录导入。
 
 | 文件 | 用途 |
 |---|---|

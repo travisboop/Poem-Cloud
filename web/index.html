@@ -122,8 +122,8 @@ function showConnectionNotice(connecting = false) {
   $('reconnectButton').hidden = offline;
   $('connectionTitle').textContent = offline ? '当前是离线展示页' : connecting ? '正在连接本地应用…' : '尚未连接本地应用';
   $('connectionText').textContent = offline
-    ? '生成新诗或诗云前，请双击同文件夹中的「启动诗云.command」，再打开可生成版本。'
-    : '请双击同文件夹中的「启动诗云.command」，保留运行窗口，再点击「重新连接」。';
+    ? '生成新诗或诗云前，请运行安装目录中的「启动诗云」文件，再打开可生成版本。安装方法见项目 README。'
+    : '请运行安装目录中的「启动诗云」文件，保留运行窗口，再点击「重新连接」。';
   if (!connected) $('modeBadge').textContent = offline ? '离线浏览' : '应用未连接';
 }
 function connectionError(error) {
@@ -180,7 +180,7 @@ async function connectApplication() {
   await action('正在连接本地应用…', async () => {
     const info = await requestJSON('/api/status', {}, 5000);
     if (info.application !== 'shiyun' || typeof info.model_sha256 !== 'string') {
-      throw Error('当前地址没有运行诗云，请双击「启动诗云.command」。');
+      throw Error('当前地址没有运行诗云，请运行安装目录中的「启动诗云」文件。');
     }
     connected = true;
     $('connectionNotice').hidden = true;

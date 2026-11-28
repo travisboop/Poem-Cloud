@@ -1,0 +1,5 @@
+# 仅用于网页推理。Intel Mac 的最后一个官方 PyTorch 版本是 2.2.2。
+torch==2.2.2; sys_platform == "darwin" and platform_machine == "x86_64"
+torch==2.6.0; sys_platform != "darwin" or platform_machine != "x86_64"
+numpy==1.26.4
+opencc-python-reimplemented==0.1.7
