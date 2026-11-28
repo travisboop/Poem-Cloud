@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>诗云 · 一首诗的生长</title>
+<style>
+:root{--paper:#f6f3eb;--ink:#203e40;--muted:#778580;--line:#dce0d5;--accent:#b88145;--white:#fffef9}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:10px 16px;background:var(--white);color:var(--ink)}button:hover{border-color:var(--accent)}button.primary{background:var(--ink);color:white;border-color:var(--ink)}button:disabled{opacity:.4;cursor:not-allowed}body.is-busy button:disabled{cursor:wait}header{height:94px;padding:20px 36px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:18px;align-items:center}.seal{border:1px solid var(--accent);color:var(--accent);padding:4px 9px;font:26px/1.2 "Songti SC",serif}.brand h1{font:30px/1.1 "Songti SC","Noto Serif CJK SC",serif;margin:0}.brand p{margin:4px 0 0;font-size:12px;color:var(--muted);letter-spacing:3px}.badge{font-size:12px;color:var(--muted)}.layout{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 94px)}aside{padding:26px 24px;border-right:1px solid var(--line);background:#f0eee5}.tabs{display:flex;border-bottom:1px solid #d1d7ca;margin-bottom:24px;gap:18px}.tab{padding:0 0 9px;border:0;border-radius:0;background:none;color:var(--muted)}.tab.active{color:var(--ink);border-bottom:2px solid var(--ink)}label{display:block;font-size:12px;color:var(--muted);margin:15px 0 6px}.row{display:flex;gap:12px}.row>div{flex:1;min-width:0}input,textarea{width:100%;background:var(--white);border:1px solid var(--line);border-radius:7px;color:var(--ink);padding:9px 10px;outline:none}input:focus,textarea:focus{border-color:var(--accent)}textarea{resize:vertical;line-height:1.9}.hint{font-size:11px;color:var(--muted);margin:6px 0 14px}.wide{width:100%;margin-top:14px}.panel[hidden]{display:none}.model-note{font-size:11px;color:var(--muted);margin-top:24px;border-top:1px solid var(--line);padding-top:18px}main{min-width:0;position:relative;padding:25px 30px}.toolbar{display:flex;gap:18px;align-items:center;justify-content:space-between}.toolbar h2{font:20px "Songti SC",serif;margin:0}.toolbar .tools{display:flex;gap:8px;align-items:center}.small{font-size:12px;padding:6px 11px}.stage{display:grid;grid-template-columns:minmax(0,1fr) 260px;height:calc(100vh - 210px);min-height:530px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#fffdf6 0%,#f6f3eb 70%);border-radius:16px;margin-top:15px}.stage:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #e7e8df;border-radius:16px}#graph{width:100%;height:100%;touch-action:none;cursor:grab}#graph:active{cursor:grabbing}.edge{stroke:#97aaa0;stroke-width:1;opacity:.38;fill:none}.edge.path{stroke:var(--accent);stroke-width:1.8;opacity:.8}.node circle{stroke:var(--paper);stroke-width:3;cursor:pointer;transition:r .15s}.node:hover circle{stroke:var(--accent)}.node text{font:13px "Songti SC",serif;fill:#45605c;pointer-events:none}.node.selected circle{stroke:#b88145;stroke-width:3}.node.selected text{fill:var(--ink);font-weight:bold}.ring{fill:none;stroke:#e2e6dc;stroke-dasharray:3 8}.poem-card{position:relative;align-self:end;width:auto;margin:22px 22px 22px 0;padding:22px 25px;background:#fffef9ed;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 35px #203e4008}.poem-card .number{font-size:10px;letter-spacing:2px;color:var(--accent)}#poemText{font:22px/2.0 "Songti SC","Noto Serif CJK SC",serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;max-height:300px;overflow:auto}#nodeMeta{font-size:11px;color:var(--muted)}.stats{position:absolute;left:22px;bottom:22px;display:flex;gap:24px}.stat b{font:26px "Songti SC",serif}.stat span{display:block;font-size:10px;color:var(--muted)}.empty{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);text-align:center;color:var(--muted);width:80%}.empty b{font:28px "Songti SC",serif;color:var(--ink)}.toast{min-height:25px;font-size:12px;color:var(--muted);margin-top:10px}.toast.error{color:#a23e32}footer{font-size:10px;color:var(--muted);display:flex;justify-content:space-between;margin-top:10px}.slider{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}.slider input{width:75px;padding:0}.offline{background:#eee6d5;border-radius:4px;padding:2px 7px;color:#92794e}@media(max-width:950px){.layout{grid-template-columns:260px 1fr}aside{padding:24px 18px}main{padding:22px 16px}.stage{grid-template-columns:minmax(0,1fr) 210px}.poem-card{width:auto;margin:16px 16px 16px 0;padding:16px}.toolbar{gap:10px;align-items:flex-start}.toolbar .tools{flex-wrap:wrap;justify-content:flex-end}.slider{display:none}#poemText{font-size:19px}}@media(max-width:700px){header{padding:18px;height:82px}.layout{display:block}aside{border-right:0;border-bottom:1px solid var(--line)}.stage{display:block;height:auto;min-height:0}#graph{display:block;height:360px}.node text{display:none}.node.selected text{display:block}.poem-card{position:relative;right:auto;bottom:auto;width:auto!important;margin:0 16px 16px}.stats{position:relative;left:auto;bottom:auto;margin:16px}.model-note{display:none}.poem-card{width:190px}.badge{font-size:10px}.stats{gap:14px}.toolbar h2{font-size:18px;white-space:nowrap}}
+.connection-notice{padding:14px;border:1px solid #d9c8aa;border-radius:8px;background:#fbf5e8;font-size:12px;margin-bottom:22px}.connection-notice p{margin:7px 0 12px}.open-app{display:block;padding:10px 12px;border-radius:7px;background:var(--ink);color:white;text-decoration:none;text-align:center}.connection-notice code{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="seal">诗</div><div><h1>诗云</h1><p>让一首诗，生长成一片诗云</p></div></div><div class="badge" id="modeBadge">一首诗的生长</div></header>
+<div class="layout"><aside>
+<section id="connectionNotice" class="connection-notice" hidden aria-live="polite">
+<strong id="connectionTitle"></strong><p id="connectionText"></p>
+<a id="openApplication" class="open-app" href="http://127.0.0.1:18765/">打开可生成版本</a>
+<button id="reconnectButton" class="small wide" hidden>重新连接</button>
+</section>
+<div class="tabs" role="tablist" aria-label="创作方式">
+  <button class="tab" id="writeTab" data-tab="write" role="tab" aria-controls="writePanel" aria-selected="false">写诗</button>
+  <button class="tab active" id="growTab" data-tab="grow" role="tab" aria-controls="growPanel" aria-selected="true">生成诗云</button>
+</div>
+<div class="panel" id="writePanel" role="tabpanel" aria-labelledby="writeTab" hidden>
+  <div class="row">
+    <div><label for="rows">行数</label><input id="rows" type="number" min="1" step="1" value="4"></div>
+    <div><label for="width">每行字数</label><input id="width" type="number" min="1" step="1" value="5"></div>
+  </div>
+  <label for="fixed">指定位置的字</label>
+  <textarea id="fixed" rows="4">1,1,新
+2,1,年
+3,1,快
+4,1,乐</textarea>
+  <p class="hint">每行填写「行号，字序，字」，从 1 开始。留空即可自由作诗。</p>
+  <button id="writeButton" class="primary wide">写一首诗</button>
+</div>
+<div class="panel" id="growPanel" role="tabpanel" aria-labelledby="growTab">
+  <label for="rootPoem">根诗</label>
+  <textarea id="rootPoem" rows="5" placeholder="输入一首诗，以换行或标点分句">新亭得佳士
+年华何所似
+快得江山清
+乐此不能寐</textarea>
+  <div class="row">
+    <div><label for="branches">每次分支数</label><input id="branches" type="number" min="1" step="1" value="3"></div>
+    <div><label for="generations">代数</label><input id="generations" type="number" min="0" step="1" value="3"></div>
+  </div>
+  <label for="growSeed">种子</label><input id="growSeed" type="text" inputmode="numeric" value="20261128">
+  <p class="hint">根诗为第 0 代。分支数、代数不设上限；相同根诗、参数和种子可重现结果。</p>
+  <button id="growButton" class="primary wide">生成诗云</button>
+  <button id="stopButton" class="wide" hidden>停止生成</button>
+</div>
+<div class="model-note">点击节点阅读诗句，也可以将其中一首设为根诗，生成新的诗云。</div>
+</aside><main>
+<div class="toolbar"><h2>一首诗的轨迹</h2><div class="tools">
+  <label class="slider">展示代数 <input id="depthFilter" type="range" min="0" max="0" value="0"></label>
+  <button id="resetView" class="small">居中</button>
+</div></div>
+<div class="stage">
+  <svg id="graph" role="img" aria-label="诗歌谱系交互图"><g id="viewport"></g></svg>
+  <div class="empty" id="empty"><b>从一首诗开始</b><p>输入根诗，生成属于你的诗云。</p></div>
+  <div class="poem-card" id="poemCard" hidden><div class="number" id="poemNumber"></div><div id="poemText"></div><div id="nodeMeta"></div><button id="useAsRoot" class="small wide">设为根诗</button></div>
+  <div class="stats"><div class="stat"><b id="nodeCount">0</b><span>首不同的诗</span></div><div class="stat"><b id="maxDepth">0</b><span>代生长</span></div></div>
+</div>
+<div class="toast" id="status" role="status" aria-live="polite">拖动平移，滚轮缩放；点击节点阅读诗句。</div>
+<footer><span>每一次变化，都可以重现。</span><span>诗云 / 第四次作业</span></footer>
+</main></div>
+<script id="embeddedCloud" type="application/json">__SHIYUN_CLOUD__</script>
+<script>
+const $ = id => document.getElementById(id);
+const NS = 'http://www.w3.org/2000/svg';
+const applicationURL = 'http://127.0.0.1:18765/';
+const colors = ['#234b4b', '#47776a', '#739581', '#b09666', '#a5b6a0', '#ac9287'];
+const generationButtons = ['writeButton', 'growButton'];
+const offline = location.protocol === 'file:';
+let nodes = [], nodeIndex = new Map(), selected = null, rootId = null, maxDepth = 0;
+let busy = false, connected = false, growthController = null, renderPending = false;
+let scale = 1, pan = {x: 0, y: 0}, drag = null;
+
+function status(text, error = false) {
+  $('status').textContent = text;
+  $('status').classList.toggle('error', error);
+}
+function tab(name) {
+  document.querySelectorAll('.tab').forEach(button => {
+    const active = button.dataset.tab === name;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-selected', String(active));
+  });
+  for (const panel of ['write', 'grow']) $(panel + 'Panel').hidden = panel !== name;
+}
+document.querySelectorAll('.tab').forEach(button => button.onclick = () => tab(button.dataset.tab));
+
+function integerInput(id, label, minimum = 0) {
+  const value = $(id).value.trim();
+  if (!/^[0-9]+$/.test(value) || BigInt(value) < BigInt(minimum)) {
+    throw Error(`${label}必须为不小于 ${minimum} 的整数。`);
+  }
+  return value;
+}
+function fixedPositions() {
+  return $('fixed').value.trim().split('\n').filter(line => line.trim()).map(line => {
+    const parts = line.split(/[,，]/).map(part => part.trim());
+    if (parts.length !== 3 || !/^[1-9][0-9]*$/.test(parts[0]) || !/^[1-9][0-9]*$/.test(parts[1]) || Array.from(parts[2]).length !== 1) {
+      throw Error('指定字请按「行号，字序，一个字」填写，行号和字序从 1 开始。');
+    }
+    return [Number(parts[0]), Number(parts[1]), parts[2]];
+  });
+}
+function updateControls() {
+  document.body.classList.toggle('is-busy', busy);
+  document.body.setAttribute('aria-busy', String(busy));
+  document.querySelectorAll('button, .panel input, .panel textarea').forEach(element => element.disabled = busy);
+  for (const id of generationButtons) {
+    $(id).disabled = busy || (!offline && !connected);
+    $(id).title = offline ? '打开本地应用后生成' : connected ? '' : '请先启动本地应用，再点击重新连接';
+  }
+  $('stopButton').hidden = !growthController;
+  $('stopButton').disabled = !growthController || growthController.signal.aborted;
+}
+function showConnectionNotice(connecting = false) {
+  $('connectionNotice').hidden = connected;
+  $('openApplication').hidden = !offline;
+  $('reconnectButton').hidden = offline;
+  $('connectionTitle').textContent = offline ? '当前是离线展示页' : connecting ? '正在连接本地应用…' : '尚未连接本地应用';
+  $('connectionText').textContent = offline
+    ? '生成新诗或诗云前，请双击同文件夹中的「启动诗云.command」，再打开可生成版本。'
+    : '请双击同文件夹中的「启动诗云.command」，保留运行窗口，再点击「重新连接」。';
+  if (!connected) $('modeBadge').textContent = offline ? '离线浏览' : '应用未连接';
+}
+function connectionError(error) {
+  connected = false;
+  showConnectionNotice();
+  return Error(error.name === 'AbortError'
+    ? '等待应用响应超时。请确认启动窗口仍在运行，再点击「重新连接」。'
+    : '与本地应用的连接已断开。请重新启动应用，然后点击「重新连接」。');
+}
+async function requestJSON(url, options = {}, timeout = 60000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeout);
+  let response, answer;
+  try {
+    response = await fetch(url, {...options, signal: controller.signal});
+    answer = await response.json();
+  } catch (error) {
+    throw connectionError(error);
+  } finally {
+    clearTimeout(timer);
+  }
+  if (!response.ok) throw Error(answer.error || '生成失败，请检查输入内容。');
+  return answer;
+}
+async function action(message, work) {
+  if (busy) return;
+  busy = true;
+  updateControls();
+  status(message);
+  try {
+    await work();
+  } catch (error) {
+    status(error.message, true);
+  } finally {
+    busy = false;
+    updateControls();
+  }
+}
+async function modelAction(view, message, work) {
+  if (offline) {
+    location.assign(applicationURL + '#' + view);
+    return;
+  }
+  if (!connected) {
+    showConnectionNotice();
+    status('请先启动本地应用，再点击「重新连接」。', true);
+    return;
+  }
+  return action(message, work);
+}
+async function connectApplication() {
+  connected = false;
+  showConnectionNotice(true);
+  await action('正在连接本地应用…', async () => {
+    const info = await requestJSON('/api/status', {}, 5000);
+    if (info.application !== 'shiyun' || typeof info.model_sha256 !== 'string') {
+      throw Error('当前地址没有运行诗云，请双击「启动诗云.command」。');
+    }
+    connected = true;
+    $('connectionNotice').hidden = true;
+    $('modeBadge').textContent = '本机生成';
+    status('根诗已准备好，可以直接生成诗云，也可以切换到「写诗」。');
+  });
+}
+$('reconnectButton').onclick = connectApplication;
+
+function svg(tag, attrs = {}, text = '') {
+  const element = document.createElementNS(NS, tag);
+  for (const [key, value] of Object.entries(attrs)) element.setAttribute(key, value);
+  element.textContent = text;
+  return element;
+}
+function transform() {
+  $('viewport').setAttribute('transform', `translate(${pan.x} ${pan.y}) scale(${scale})`);
+}
+function nodeExcerpt(node) {
+  const lines = node.poem.split('\n'), parent = nodeIndex.get(node.parent);
+  if (!parent) return Array.from(lines[0]).slice(0, 7).join('');
+  const original = parent.poem.split('\n').map(line => Array.from(line));
+  let best = 0, mostChanges = -1;
+  lines.forEach((line, index) => {
+    const changes = Array.from(line).filter((char, column) => char !== original[index]?.[column]).length;
+    if (changes > mostChanges) {best = index; mostChanges = changes;}
+  });
+  return Array.from(lines[best]).slice(0, 7).join('');
+}
+function draw() {
+  const group = $('viewport');
+  group.replaceChildren();
+  const rect = $('graph').getBoundingClientRect(), mobile = rect.width < 450;
+  const cx = rect.width * 0.5, cy = rect.height * (mobile ? 0.5 : 0.44);
+  const visible = nodes.filter(node => node.depth <= Number($('depthFilter').value));
+  const levels = new Map(), positions = new Map([[rootId, {x: cx, y: cy}]]);
+  for (const node of visible) {
+    if (node.depth === 0) continue;
+    if (!levels.has(node.depth)) levels.set(node.depth, []);
+    levels.get(node.depth).push(node);
+  }
+  const radius = Math.min(rect.width * 0.39, rect.height * 0.39);
+  for (const [depth, level] of levels) {
+    const r = radius * depth / Math.max(maxDepth, 1);
+    group.append(svg('circle', {class: 'ring', cx, cy, r}));
+    level.forEach((node, index) => {
+      const angle = 2 * Math.PI * index / level.length - Math.PI / 2 + (depth % 2) * 0.13;
+      positions.set(node.id, {x: cx + r * Math.cos(angle), y: cy + r * Math.sin(angle)});
+    });
+  }
+  const ancestry = new Set();
+  let current = selected;
+  while (current && !ancestry.has(current.id)) {
+    ancestry.add(current.id);
+    current = nodeIndex.get(current.parent);
+  }
+  for (const node of visible) {
+    if (!node.parent || !positions.has(node.parent)) continue;
+    const a = positions.get(node.parent), b = positions.get(node.id);
+    group.append(svg('path', {
+      d: `M${a.x},${a.y} Q${(a.x + b.x)/2},${(a.y + b.y)/2 - 12} ${b.x},${b.y}`,
+      class: 'edge' + (ancestry.has(node.id) ? ' path' : '')
+    }));
+  }
+  for (const node of visible) {
+    const p = positions.get(node.id) || {x: cx, y: cy};
+    const g = svg('g', {class: 'node' + (selected?.id === node.id ? ' selected' : ''),
+      transform: `translate(${p.x} ${p.y})`, tabindex: 0, role: 'button',
+      'aria-label': node.poem.replaceAll('\n', '，')});
+    g.append(svg('circle', {r: node.depth === 0 ? 12 : 7, fill: colors[Math.min(node.depth, colors.length - 1)]}));
+    if (visible.length <= 150 || selected?.id === node.id) {
+      g.append(svg('text', {x: 0, y: -17, 'text-anchor': 'middle'}, nodeExcerpt(node)));
+    }
+    g.append(svg('title', {}, node.poem));
+    g.onclick = event => {event.stopPropagation(); choose(node);};
+    g.onkeydown = event => {if (event.key === 'Enter') choose(node);};
+    group.append(g);
+  }
+  $('empty').hidden = nodes.length > 0;
+  $('nodeCount').textContent = nodes.length;
+  $('maxDepth').textContent = maxDepth;
+  transform();
+}
+function scheduleDraw() {
+  if (renderPending) return;
+  renderPending = true;
+  requestAnimationFrame(() => {renderPending = false; draw();});
+}
+function updateDepthFilter(reset = false) {
+  const filter = $('depthFilter'), showAll = reset || filter.value === filter.max;
+  filter.max = String(maxDepth);
+  if (showAll) filter.value = String(maxDepth);
+}
+function choose(node) {
+  selected = node;
+  $('poemCard').hidden = !node;
+  if (node) {
+    $('poemNumber').textContent = node.depth === 0 ? '根诗 · ROOT' : `第 ${node.depth} 代 · ${nodes.indexOf(node) + 1}`;
+    $('poemText').textContent = node.poem;
+    $('nodeMeta').textContent = node.seed === null || node.seed === undefined ? '诗云的起点' : `种子 ${node.seed}`;
+  }
+  scheduleDraw();
+}
+function load(cloud, reset = true) {
+  const selection = selected?.id;
+  nodes = cloud.nodes || [];
+  nodeIndex = new Map(nodes.map(node => [node.id, node]));
+  rootId = cloud.root || nodes[0]?.id;
+  maxDepth = nodes.reduce((maximum, node) => Math.max(maximum, node.depth), 0);
+  updateDepthFilter(reset);
+  if (reset) {
+    scale = 1;
+    pan = {x: 0, y: 0};
+    if (nodes.length) $('rootPoem').value = nodes[0].poem;
+  }
+  choose((reset ? null : nodeIndex.get(selection)) || nodes[0] || null);
+}
+function receiveNode(node) {
+  if (node.parent === null) {
+    load({root: node.id, nodes: [node]});
+    return;
+  }
+  if (nodeIndex.has(node.id)) return;
+  nodes.push(node);
+  nodeIndex.set(node.id, node);
+  maxDepth = Math.max(maxDepth, node.depth);
+  updateDepthFilter();
+  scheduleDraw();
+  status(`正在生成第 ${node.depth} 代，已有 ${nodes.length} 首诗…`);
+}
+
+$('writeButton').onclick = () => modelAction('write', '正在逐字写诗…', async () => {
+  const answer = await requestJSON('/api/generate', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({rows: integerInput('rows', '行数', 1), width: integerInput('width', '每行字数', 1), fixed: fixedPositions()})
+  });
+  load({root: answer.id, nodes: [{...answer, parent: null, depth: 0}]});
+  status('新诗已写好，并填入根诗。切换到「生成诗云」即可继续。');
+});
+$('useAsRoot').onclick = () => {
+  if (!selected) return;
+  $('rootPoem').value = selected.poem;
+  tab('grow');
+  status('已设为根诗，点击「生成诗云」开始。');
+};
+
+async function grow(data) {
+  const controller = new AbortController();
+  growthController = controller;
+  updateControls();
+  let reader, complete = false;
+  try {
+    const response = await fetch('/api/grow', {
+      method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/x-ndjson'},
+      body: JSON.stringify(data), signal: controller.signal
+    });
+    if (!response.ok) {
+      const answer = await response.json();
+      throw Error(answer.error || '生成失败，请检查输入内容。');
+    }
+    reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let pending = '';
+    function receive(line) {
+      if (!line.trim()) return;
+      const event = JSON.parse(line);
+      if (event.type === 'node') receiveNode(event.node);
+      if (event.type === 'progress') {
+        status(`正在生成第 ${event.depth} 代，已有 ${nodes.length} 首诗，已尝试 ${event.attempts} 次…`);
+      }
+      if (event.type === 'error') throw Error(event.error);
+      if (event.type === 'complete') {
+        complete = true;
+        load(event.cloud, false);
+        status(`诗云已生成：${nodes.length} 首诗，${maxDepth} 代。重复或未通过筛选的候选未加入。`);
+      }
+    }
+    while (true) {
+      const {value, done} = await reader.read();
+      pending += decoder.decode(value, {stream: !done});
+      let boundary;
+      while ((boundary = pending.indexOf('\n')) !== -1) {
+        receive(pending.slice(0, boundary));
+        pending = pending.slice(boundary + 1);
+      }
+      if (done) break;
+    }
+    if (pending.trim()) receive(pending);
+    if (!complete) throw connectionError(Error('incomplete stream'));
+  } catch (error) {
+    if (controller.signal.aborted) {
+      status(`已停止生成，保留当前 ${nodes.length} 首诗。`);
+    } else if (error instanceof TypeError) {
+      throw connectionError(error);
+    } else {
+      throw error;
+    }
+  } finally {
+    if (reader) await reader.cancel().catch(() => {});
+    growthController = null;
+    scheduleDraw();
+    updateControls();
+  }
+}
+$('growButton').onclick = () => modelAction('grow', '正在生成诗云…', async () => {
+  const poem = $('rootPoem').value.trim();
+  if (!poem) throw Error('请先输入根诗。');
+  await grow({poem, branching: integerInput('branches', '分支数', 1),
+    depth: integerInput('generations', '代数'), seed: integerInput('growSeed', '种子')});
+});
+$('stopButton').onclick = () => {growthController?.abort(); updateControls();};
+$('depthFilter').oninput = scheduleDraw;
+$('resetView').onclick = () => {scale = 1; pan = {x: 0, y: 0}; transform();};
+$('graph').addEventListener('wheel', event => {
+  event.preventDefault();
+  scale = Math.max(0.4, Math.min(3, scale * Math.exp(-event.deltaY * 0.001)));
+  transform();
+}, {passive: false});
+$('graph').addEventListener('pointerdown', event => {
+  if (event.target.closest('.node')) return;
+  drag = {x: event.clientX - pan.x, y: event.clientY - pan.y};
+  $('graph').setPointerCapture(event.pointerId);
+});
+$('graph').addEventListener('pointermove', event => {
+  if (drag) {pan = {x: event.clientX - drag.x, y: event.clientY - drag.y}; transform();}
+});
+$('graph').addEventListener('pointerup', () => drag = null);
+$('graph').addEventListener('pointercancel', () => drag = null);
+window.addEventListener('resize', scheduleDraw);
+
+async function initialize() {
+  const text = $('embeddedCloud').textContent.trim();
+  if (text.startsWith('{')) {
+    const cloud = JSON.parse(text);
+    load(cloud);
+    if (cloud.config) {
+      $('branches').value = cloud.config.branching ?? 3;
+      $('generations').value = cloud.config.depth ?? 3;
+      $('growSeed').value = cloud.config.seed ?? 20261128;
+    }
+  } else {
+    load({root: 'root', nodes: [{id: 'root', parent: null, depth: 0, poem: $('rootPoem').value, seed: null}]});
+  }
+  const requested = location.hash.slice(1);
+  tab(['write', 'grow'].includes(requested) ? requested : 'grow');
+  if (offline) {
+    $('writeButton').textContent = '打开应用写诗';
+    $('growButton').textContent = '打开应用生成诗云';
+    showConnectionNotice();
+    updateControls();
+    status('已展示默认诗云。生成新诗或诗云，请打开本地应用。');
+  } else {
+    await connectApplication();
+  }
+}
+initialize().catch(error => {showConnectionNotice(); status(error.message, true); updateControls();});
+</script></body></html>

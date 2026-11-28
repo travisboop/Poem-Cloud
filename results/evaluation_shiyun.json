@@ -1,0 +1,2298 @@
+{
+  "checkpoint": "models/shiyun.pt",
+  "sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+  "split": "test",
+  "mutation_config": {
+    "global_strength": 0.12,
+    "line_strength": 0.2,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8,
+    "editable_fraction": 0.35
+  },
+  "started_at_unix": 1795818595.1693294,
+  "evaluation_types": {
+    "language": "real_gt",
+    "constraints": "deterministic_contract",
+    "similarity": "self_supervised_proxy",
+    "poetic_quality": "not_human_rated"
+  },
+  "language": {
+    "nll": 5.444688859224754,
+    "accuracy": 0.11687209047118484,
+    "characters": 519414,
+    "ppl": 231.5252315641095
+  },
+  "constraint_cases": [
+    {
+      "poem": "新月与霜月\n秋风春月明\n不知人世尽\n何处白云月",
+      "lines": [
+        "新月与霜月",
+        "秋风春月明",
+        "不知人世尽",
+        "何处白云月"
+      ],
+      "decoder_score": -0.7577484130859375,
+      "base_nll": 3.8581783771514893,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.8581783771514893,
+      "seed": 20261128,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新春已送两年梅\n好上春来总不知\n半岁此人多不见\n梦回池上月边月",
+      "lines": [
+        "新春已送两年梅",
+        "好上春来总不知",
+        "半岁此人多不见",
+        "梦回池上月边月"
+      ],
+      "decoder_score": -0.40930444853646414,
+      "base_nll": 3.9352264404296875,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.9352264404296875,
+      "seed": 20261129,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          7,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新种春无路\n桃红春色浓\n春山不禁雨\n草树故长安\n客到江南日\n江流雁呌来\n风波何寂寞\n云木故山月",
+      "lines": [
+        "新种春无路",
+        "桃红春色浓",
+        "春山不禁雨",
+        "草树故长安",
+        "客到江南日",
+        "江流雁呌来",
+        "风波何寂寞",
+        "云木故山月"
+      ],
+      "decoder_score": 0.0760690450668335,
+      "base_nll": 4.103307247161865,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.103307247161865,
+      "seed": 20261130,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          8,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新诗已作霜云\n半发春风看雨\n一樽酒醒醉月",
+      "lines": [
+        "新诗已作霜云",
+        "半发春风看雨",
+        "一樽酒醒醉月"
+      ],
+      "decoder_score": -0.7284798092312283,
+      "base_nll": 3.90265154838562,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.90265154838562,
+      "seed": 20261131,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          6,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新桥流落五门秋日\n碧树春风吹落花月",
+      "lines": [
+        "新桥流落五门秋日",
+        "碧树春风吹落花月"
+      ],
+      "decoder_score": -0.9233328104019165,
+      "base_nll": 3.964134693145752,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.964134693145752,
+      "seed": 20261132,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          8,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新春已\n如何春日无\n日日看月",
+      "lines": [
+        "新春已",
+        "如何春日无",
+        "日日看月"
+      ],
+      "decoder_score": -0.8766565322875977,
+      "base_nll": 4.153314590454102,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.153314590454102,
+      "seed": 20261133,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          4,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    }
+  ],
+  "acrostics": [
+    {
+      "poem": "新岁三辰美\n年年百世中\n快风应不在\n乐入百花开",
+      "lines": [
+        "新岁三辰美",
+        "年年百世中",
+        "快风应不在",
+        "乐入百花开"
+      ],
+      "decoder_score": -1.1255556106567384,
+      "base_nll": 4.424804210662842,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.424804210662842,
+      "seed": 17,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新晴得寒雨\n年岁有来迟\n快睡如何少\n乐缘亦可怜",
+      "lines": [
+        "新晴得寒雨",
+        "年岁有来迟",
+        "快睡如何少",
+        "乐缘亦可怜"
+      ],
+      "decoder_score": -1.1320277214050294,
+      "base_nll": 4.571094036102295,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.571094036102295,
+      "seed": 23,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新亭得佳士\n年华何所似\n快得江山清\n乐此不能寐",
+      "lines": [
+        "新亭得佳士",
+        "年华何所似",
+        "快得江山清",
+        "乐此不能寐"
+      ],
+      "decoder_score": -1.376035213470459,
+      "base_nll": 4.314586639404297,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.314586639404297,
+      "seed": 47,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新亭明日月\n年事欲沾襟\n快似人间梦\n乐从三十年",
+      "lines": [
+        "新亭明日月",
+        "年事欲沾襟",
+        "快似人间梦",
+        "乐从三十年"
+      ],
+      "decoder_score": -1.274939727783203,
+      "base_nll": 4.048312664031982,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.048312664031982,
+      "seed": 59,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    }
+  ],
+  "mutations": [
+    {
+      "source_id": "00158387ffe95dda15b6",
+      "original": "杀气先归江上林\n貔貅百万想同心\n明朝灭尽天骄子\n南北东西尽好音",
+      "poem": "杀气先归江上林\n一貅百仞想同心\n明朝灭尽天骄子\n南北东西几处传",
+      "lines": [
+        "杀气先归江上林",
+        "一貅百仞想同心",
+        "明朝灭尽天骄子",
+        "南北东西几处传"
+      ],
+      "decoder_score": -1.5491982868739538,
+      "base_nll": 4.870369911193848,
+      "similarity": 0.9457889795303345,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.17857142857142858,
+      "selection_score": -4.382547042029245,
+      "seed": 1000,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "a05b22a1c3c8fefef08b00935c91b88d3f385a8ff0e00f6f59295ff8f14f59f6",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "001a400c6ba97a06772d",
+      "original": "青青千里乱春袍\n宿雨催红出小桃\n回首北城无限思\n日酣川浄野云高",
+      "poem": "青青千里柳绵绵\n宿雨催花出小桃\n回首北城无限思\n日酣川净野云高",
+      "lines": [
+        "青青千里柳绵绵",
+        "宿雨催花出小桃",
+        "回首北城无限思",
+        "日酣川净野云高"
+      ],
+      "decoder_score": -1.3695144653320312,
+      "base_nll": 4.550607204437256,
+      "similarity": 0.97627854347229,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.17857142857142858,
+      "selection_score": -4.0114401108878,
+      "seed": 1001,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "9722709753ccf891821eacd3f839962b34e252962e38536d19385657a36f117b",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "001bf3755dfa8582eb4a",
+      "original": "天柱华心结蕊宫\n翠蛟飞玉滚溪风\n岩生洞穴非人世\n不到那知造化功",
+      "poem": "天柱怀中结蕊丹\n翠蛟飞跃碧溪风\n岩空洞穴无人世\n不到那知造化功",
+      "lines": [
+        "天柱怀中结蕊丹",
+        "翠蛟飞跃碧溪风",
+        "岩空洞穴无人世",
+        "不到那知造化功"
+      ],
+      "decoder_score": -1.7099409103393555,
+      "base_nll": 4.586410045623779,
+      "similarity": 0.9557162523269653,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.25,
+      "selection_score": -4.093328180313111,
+      "seed": 1002,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "37779b8b891deb239e85afe0a9c2f112e1ba64374b84b9789672cc2ea7818757",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "001cd9bd1d23b293cdb9",
+      "original": "闻说旌阳旧筑坛\n故浮修水一来看\n至今磨剑池犹在\n冷浸一天星斗寒",
+      "poem": "闻说旌阳旧筑祠\n故浮修竹一来明\n至今磨剑池犹在\n冷浸一天星斗昏",
+      "lines": [
+        "闻说旌阳旧筑祠",
+        "故浮修竹一来明",
+        "至今磨剑池犹在",
+        "冷浸一天星斗昏"
+      ],
+      "decoder_score": -1.7890159061976842,
+      "base_nll": 5.123172283172607,
+      "similarity": 0.9591726064682007,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -4.671329441070556,
+      "seed": 1003,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "047d5807d7a6884d6108f033546fab05297ffc792e35d8a0d466cc2539585892",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00259103431bf05ee71f",
+      "original": "只道今春不肯晴\n已晴谁遣不郊行\n忍违花底提壶语\n不虑屋头鸠妇鸣",
+      "poem": "只道今春不肯晴\n已晴谁遣得郊行\n多烦醉底提壶处\n不觉屋头鸠妇鸣",
+      "lines": [
+        "只道今春不肯晴",
+        "已晴谁遣得郊行",
+        "多烦醉底提壶处",
+        "不觉屋头鸠妇鸣"
+      ],
+      "decoder_score": -2.3271181924002513,
+      "base_nll": 5.077338218688965,
+      "similarity": 0.9357991814613342,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.21428571428571427,
+      "selection_score": -4.703480888094221,
+      "seed": 1004,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "459737df1c055a7f5c7385d0d7f20c0d8bab6d90e27cc8497f58a42add223bc0",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00463e74b386e4b6ead9",
+      "original": "李君禅味诗情里\n解作黄金不润身\n目断白衣檐酒阒\n何妨聊破一罏春",
+      "poem": "李君禅味诗情里\n解作黄金不润时\n目断白衣檐榻阒\n不妨一破一罏春",
+      "lines": [
+        "李君禅味诗情里",
+        "解作黄金不润时",
+        "目断白衣檐榻阒",
+        "不妨一破一罏春"
+      ],
+      "decoder_score": -2.786417007446289,
+      "base_nll": 5.674161911010742,
+      "similarity": 0.9289348125457764,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -5.396119469233922,
+      "seed": 1005,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "e779ce2cac880324eba9b28ea3d871878b1c25ec6e01c470d2f202bd10e385e2",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "004d18b2b6d205d1be7f",
+      "original": "笑取功名指顾间\n归来心与倦云闲\n闭关不作南柯想\n睡起香凝金愽山",
+      "poem": "笑取功名指顾间\n归来心与偶云闲\n闭门不作南柯相\n睡起香凝旧愽山",
+      "lines": [
+        "笑取功名指顾间",
+        "归来心与偶云闲",
+        "闭门不作南柯相",
+        "睡起香凝旧愽山"
+      ],
+      "decoder_score": -2.257801055908203,
+      "base_nll": 4.9932379722595215,
+      "similarity": 0.9458307027816772,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -4.622386425563267,
+      "seed": 1006,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "e57808b593bc8aee85808b93dc7d4d4c86085924160e8c5edebe32e68832e65a",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "004d25a58f75b951303e",
+      "original": "先生仙去拥霓旌\n数宇犹存简寂名\n还向个中真得味\n从教甜苦笋边生",
+      "poem": "一生仙去拥霓旌\n数宇犹存简外存\n到向个中真得味\n从教贪苦竹边生",
+      "lines": [
+        "一生仙去拥霓旌",
+        "数宇犹存简外存",
+        "到向个中真得味",
+        "从教贪苦竹边生"
+      ],
+      "decoder_score": -1.7112787791660853,
+      "base_nll": 5.205282211303711,
+      "similarity": 0.9359405040740967,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.21428571428571427,
+      "selection_score": -4.738935910633632,
+      "seed": 1007,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "a9bd0ce42c30991ee04c989c33da6c3902425668c1285b9059451fb146123d76",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "005154709b3b44dc9d4d",
+      "original": "天亦寒痴日易曛\n客情黯黯似春云\n不知细雨止还作\n自倚篮舆看水纹",
+      "poem": "天亦寒痴日易曛\n客情黯黯似春云\n不知细雨还须健\n自倚篮舆看水头",
+      "lines": [
+        "天亦寒痴日易曛",
+        "客情黯黯似春云",
+        "不知细雨还须健",
+        "自倚篮舆看水头"
+      ],
+      "decoder_score": -1.9201503481183733,
+      "base_nll": 4.57919979095459,
+      "similarity": 0.9708248376846313,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -4.137705330167498,
+      "seed": 1008,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "bd9b985edf19483378bcd009a43733f69e608886b92ea1b77afa6e5ffc6aac27",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00773c52a2604adaeda9",
+      "original": "苍崖棱层草芊绵\n巨木半死生枯烟\n羸牛日晚已噍草\n稚子天寒犹打钱",
+      "poem": "苍崖苍层草芊芊\n巨木半死生枯烟\n羸牛日晚生噍草\n稚子天寒犹打人",
+      "lines": [
+        "苍崖苍层草芊芊",
+        "巨木半死生枯烟",
+        "羸牛日晚生噍草",
+        "稚子天寒犹打人"
+      ],
+      "decoder_score": -2.4944359915597096,
+      "base_nll": 5.797729969024658,
+      "similarity": 0.9755626916885376,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -5.438588071550642,
+      "seed": 1009,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "653ad1db22364477633283e7d45a0ca734471529e876756b6446a7830be060ad",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "009bb1209733f7fb9a14",
+      "original": "九曲黄河万里沙\n浪淘风簸自天涯\n如今直上银河去\n同到牵牛织女家",
+      "poem": "九曲黄河万里沙\n浪淘风簸自天涯\n如今直上银河去\n何处鸳鸯织女家",
+      "lines": [
+        "九曲黄河万里沙",
+        "浪淘风簸自天涯",
+        "如今直上银河去",
+        "何处鸳鸯织女家"
+      ],
+      "decoder_score": -1.9641835348946708,
+      "base_nll": 4.276708602905273,
+      "similarity": 0.9512832164764404,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -3.857452417101179,
+      "seed": 1010,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "568a2fb2bb32b167ac66872b68f6be288684fe6d1d0cee3d5b99b71f949416a5",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "009d2d459170b16a2ccf",
+      "original": "极目澄澄水照空\n白苹红蓼战西风\n三千里外深深意\n铁券谁将累祖翁",
+      "poem": "极目澄澄日照空\n白苹红蓼战西风\n百千里外深深意\n铁券谁将累姓名",
+      "lines": [
+        "极目澄澄日照空",
+        "白苹红蓼战西风",
+        "百千里外深深意",
+        "铁券谁将累姓名"
+      ],
+      "decoder_score": -1.777900287083217,
+      "base_nll": 4.227497100830078,
+      "similarity": 0.9580377340316772,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -3.774894813810076,
+      "seed": 1011,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "26f6317052184860b91ebc859104f8cd0943379345da4a8614c1cff9011d847d",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00a4b34a085ed42c030f",
+      "original": "鹭行飞起绿杨岸\n渔笛吹残明月滩\n一片画图收不得\n何人终日倚阑干",
+      "poem": "鹭行飞起绿杨岸\n渔笛吹残夜月明\n一片画图收不得\n何人终日对斜干",
+      "lines": [
+        "鹭行飞起绿杨岸",
+        "渔笛吹残夜月明",
+        "一片画图收不得",
+        "何人终日对斜干"
+      ],
+      "decoder_score": -1.3877822331019811,
+      "base_nll": 4.092484474182129,
+      "similarity": 0.9753488898277283,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -3.5675155544281005,
+      "seed": 1012,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "2668d7f17c7d7f06d8d58152ca71ad457af0db3f445f3f5f7cf40196e015ed2c",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00b9748abdedcff5cf0f",
+      "original": "轩窗高下傍岩隈\n花木层层取次栽\n谁道山深春色晚\n等闲桃李已齐开",
+      "poem": "轩窗高下傍岩隈\n草木层层取次栽\n谁道山深春色晚\n等闲桃李便成春",
+      "lines": [
+        "轩窗高下傍岩隈",
+        "草木层层取次栽",
+        "谁道山深春色晚",
+        "等闲桃李便成春"
+      ],
+      "decoder_score": -1.4034889766148158,
+      "base_nll": 3.8693137168884277,
+      "similarity": 0.9779722690582275,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -3.344602105276925,
+      "seed": 1013,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "54ea9f5a1a41d712a25b26745aae5640a614cfa2a5f86af790c09d561da45f32",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00ed24bc723198f557da",
+      "original": "道高德高名愈高\n问佛法而吹布毛\n不是寻常闲啐啄\n飞出凤儿空鹊巢",
+      "poem": "道高杰高虽愈高\n问佛法来吹布毛\n不是寻常供坐啄\n飞来凤儿空鹊巢",
+      "lines": [
+        "道高杰高虽愈高",
+        "问佛法来吹布毛",
+        "不是寻常供坐啄",
+        "飞来凤儿空鹊巢"
+      ],
+      "decoder_score": -2.294339043753488,
+      "base_nll": 6.005701541900635,
+      "similarity": 0.9550713896751404,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.21428571428571427,
+      "selection_score": -5.611509572437831,
+      "seed": 1014,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "031eeaa5b5641efb1f9037477456d228e744a617faaa58835971d96b6f8b369d",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0118f9dec5ae8444010b",
+      "original": "渥洼驹孰非龙种\n丹穴雏皆是凤毛\n却怪韩公产韩昶\n不如枚叔有枚皋",
+      "poem": "渥洼驹孰非龙种\n丹穴人皆是凤龙\n莫怪韩公大韩昶\n不如枚叔有枚臯",
+      "lines": [
+        "渥洼驹孰非龙种",
+        "丹穴人皆是凤龙",
+        "莫怪韩公大韩昶",
+        "不如枚叔有枚臯"
+      ],
+      "decoder_score": -3.413422175816127,
+      "base_nll": 5.9203009605407715,
+      "similarity": 0.9673221111297607,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.17857142857142858,
+      "selection_score": -5.694885169437954,
+      "seed": 1015,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "880e95e1e9287e394a391394491867bb5e268d58290dfd59154e506cd644cf47",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "012940b2cd699435360e",
+      "original": "冥冥烟外鸟飞归\n野老得鱼收网回\n隔浦断霞沉欲尽\n半弯新月出云来",
+      "poem": "冥冥烟外鸟飞归\n野老得鱼收网行\n隔浦断烟沉欲尽\n半衔新月出云还",
+      "lines": [
+        "冥冥烟外鸟飞归",
+        "野老得鱼收网行",
+        "隔浦断烟沉欲尽",
+        "半衔新月出云还"
+      ],
+      "decoder_score": -1.5890701838902064,
+      "base_nll": 4.867959499359131,
+      "similarity": 0.9587558507919312,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -4.386458203451974,
+      "seed": 1016,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "e29e85e4886687bff72479ae85e315139701e062a2e21a21d674dbfb40f1c028",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0132bc29f8430bfb2dbb",
+      "original": "安石榴花作意开\n杖藜聊复为渠来\n何人风味更不浅\n屐齿峥嵘付绿苔",
+      "poem": "得石榴花作远开\n杖藜聊复为渠看\n何人风味更不浅\n屐齿峥嵘似绿苔",
+      "lines": [
+        "得石榴花作远开",
+        "杖藜聊复为渠看",
+        "何人风味更不浅",
+        "屐齿峥嵘似绿苔"
+      ],
+      "decoder_score": -1.5091284343174525,
+      "base_nll": 4.397012233734131,
+      "similarity": 0.9697291851043701,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -3.89474100794111,
+      "seed": 1017,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "00c8a306567faf5b6dcf00b767eccd46fba6e7507edc5b3f916f3a92df75ea41",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0139f8c60d61ee7789ba",
+      "original": "至宝非关少识真\n都缘未覩十城珍\n如何绝域穷南地\n却有唐朝辅相人",
+      "poem": "元宝非关少识真\n都缘未覩五侯中\n如何绝域穷南地\n却有唐朝帝相知",
+      "lines": [
+        "元宝非关少识真",
+        "都缘未覩五侯中",
+        "如何绝域穷南地",
+        "却有唐朝帝相知"
+      ],
+      "decoder_score": -2.032924379621233,
+      "base_nll": 4.908851623535156,
+      "similarity": 0.9673463702201843,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.21428571428571427,
+      "selection_score": -4.4656274700164795,
+      "seed": 1018,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "00545a98a692346845fa657d4ca8728e666f9b62ddf3961cb8b5157939d81dd1",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "015bb0e04aacdc0479ef",
+      "original": "几日陟云烟\n危峰懒著鞭\n聊将临别意\n为我谢悠然",
+      "poem": "几日陟云烟\n危峰懒著鞭\n欲将临别意\n为寄谢心然",
+      "lines": [
+        "几日陟云烟",
+        "危峰懒著鞭",
+        "欲将临别意",
+        "为寄谢心然"
+      ],
+      "decoder_score": -1.5692267417907715,
+      "base_nll": 5.21614933013916,
+      "similarity": 0.9459701776504517,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.15,
+      "selection_score": -4.739757199287414,
+      "seed": 1019,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "b4ca80b86eaf5ae60abc870753906972503c9de483aa6b999fb90d76bec0d743",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "01613542404ece359704",
+      "original": "西风黄叶北门街\n有句无人为翦裁\n冲突前驱公会否\n要求一语定敲推",
+      "poem": "西风黄叶北门前\n有个无人为翦裁\n冲突下驱从此否\n要求一语定敲推",
+      "lines": [
+        "西风黄叶北门前",
+        "有个无人为翦裁",
+        "冲突下驱从此否",
+        "要求一语定敲推"
+      ],
+      "decoder_score": -1.8810204097202845,
+      "base_nll": 5.165261745452881,
+      "similarity": 0.9632480144500732,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.17857142857142858,
+      "selection_score": -4.7132449667794365,
+      "seed": 1020,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "e6046e81eb3885043f79ce41741f91df3fe3edd66c23efffc63bcfe3c53dd7ba",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0164bc250cd3ab9796f3",
+      "original": "风前敲落珊瑚枝\n白玉鞭头直下垂\n要识香林家住处\n水晶宫殿草离离",
+      "poem": "风前敲落珊瑚枝\n白首扶桑直下垂\n要识香林家住处\n水晶宫里草离离",
+      "lines": [
+        "风前敲落珊瑚枝",
+        "白首扶桑直下垂",
+        "要识香林家住处",
+        "水晶宫里草离离"
+      ],
+      "decoder_score": -1.3726718085152763,
+      "base_nll": 4.312877178192139,
+      "similarity": 0.9647279381752014,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -3.794138456072126,
+      "seed": 1021,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "7d5c7b1edc4c356b5a352ed493908fe8cad628a362571daeec720d5c56cd4516",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "016cc2fca1ef5f309a21",
+      "original": "襄王不用直臣筹\n放逐南来泽国秋\n自向波间葬鱼腹\n楚人徒倚济川舟",
+      "poem": "襄王不用复军筹\n放逐南来泽国秋\n自向波间民鱼腹\n楚人相倚济川舟",
+      "lines": [
+        "襄王不用复军筹",
+        "放逐南来泽国秋",
+        "自向波间民鱼腹",
+        "楚人相倚济川舟"
+      ],
+      "decoder_score": -1.9858935219900948,
+      "base_nll": 5.209231376647949,
+      "similarity": 0.9693984985351562,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.14285714285714285,
+      "selection_score": -4.7787394632611955,
+      "seed": 1022,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "66af4918fc8c5f6b49a19a934f01bd7d260a746ef8dbbcd62590766b439f1858",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0179cbef459dcbaccb52",
+      "original": "海上独归惭不及\n邑中遗爱定无双\n兰桡起唱逐流去\n却恨山溪通外江",
+      "poem": "江上往归惭不及\n邑中遗爱定无双\n玉桡起逐长歌去\n却恨山溪通外江",
+      "lines": [
+        "江上往归惭不及",
+        "邑中遗爱定无双",
+        "玉桡起逐长歌去",
+        "却恨山溪通外江"
+      ],
+      "decoder_score": -2.2087974548339844,
+      "base_nll": 5.324588298797607,
+      "similarity": 0.971005380153656,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.21428571428571427,
+      "selection_score": -4.904817898614066,
+      "seed": 1023,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "mutation_algorithm": "sparse-latent-v1",
+      "editable_positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "matrix": null,
+      "matrix_sha256": "26a7011b1d0859c8f7a88b3b4f7fb5c2246715546e8a1b6eda4bb1ddab89bb3d",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.2,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8,
+        "editable_fraction": 0.35
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    }
+  ],
+  "replay": {
+    "same_seed_equal": true,
+    "seed_matrix_equal": true,
+    "different_from_original": true
+  },
+  "noise_sensitivity": {
+    "source_id": "00158387ffe95dda15b6",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "poems": [
+      "杀气先归江上林\n貔貅万里想同心\n明朝灭尽天公子\n南北东西总好音",
+      "杀气先归江上林\n金貅三万想同心\n明朝灭尽天骄子\n南北东西见好声",
+      "杀气先归江上林\n雕貅三万事同踪\n明朝灭尽天骄子\n南北东西见好音",
+      "一气先归江上林\n一貅百万想同心\n明朝灭尽天孙子\n南北东西几好音",
+      "杀气先归江上林\n雕貅百万想同心\n明朝暗见天骄子\n南北东西见好音",
+      "力气先归江上林\n貔貅三万不同心\n明朝灭尽天骄子\n南北东西见好音",
+      "一气先归江上林\n貔貅三万不同心\n明朝灭尽天狼子\n南北东西尽好音",
+      "杀气先归江上林\n一貅百万想同心\n明朝不尽天骄老\n南北西西尽好音",
+      "一气先归江上林\n貔貅百里想同生\n明朝灭尽天骄后\n南北东西尽有时",
+      "杀气先归江上林\n貔貅百万想同心\n明朝空动天骄后\n南北西西尽好音"
+    ],
+    "unique_outputs": 10,
+    "total": 10
+  },
+  "mutation_summary": {
+    "n": 24,
+    "mean_similarity": 0.9593777557214102,
+    "mean_edit_ratio": 0.16845238095238094,
+    "mean_base_nll": 4.927143633365631,
+    "mean_repeat_ratio": 0.0,
+    "all_changed": true
+  },
+  "finished_at_unix": 1795818601.1213067,
+  "constraints": {
+    "cases": 6,
+    "shape_pass": 6,
+    "fixed_pass": 6
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "results": [
+    {
+      "batch": 128,
+      "poems_per_second": 15437.54579477416,
+      "characters_per_second": 864502.5645073529,
+      "peak_memory_gb": 0.664177417755127
+    },
+    {
+      "batch": 256,
+      "poems_per_second": 17811.361545302894,
+      "characters_per_second": 997436.246536962,
+      "peak_memory_gb": 1.2955727577209473
+    },
+    {
+      "batch": 512,
+      "poems_per_second": 20425.483451191027,
+      "characters_per_second": 1143827.0732666976,
+      "peak_memory_gb": 2.553830146789551
+    },
+    {
+      "batch": 768,
+      "poems_per_second": 20677.307091528586,
+      "characters_per_second": 1157929.1971256007,
+      "peak_memory_gb": 3.810756206512451
+    }
+  ],
+  "chosen": {
+    "batch": 512,
+    "poems_per_second": 20425.483451191027,
+    "characters_per_second": 1143827.0732666976,
+    "peak_memory_gb": 2.553830146789551
+  }
+}

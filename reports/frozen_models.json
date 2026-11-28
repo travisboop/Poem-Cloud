@@ -1,0 +1,68 @@
+{
+  "frozen_at_unix": 1795818581.331035,
+  "selected": "models/shiyun_joint.pt",
+  "models": {
+    "rnn": {
+      "path": "models/rnn.pt",
+      "sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+    },
+    "lstm": {
+      "path": "models/lstm.pt",
+      "sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95"
+    },
+    "shiyun_base": {
+      "path": "models/shiyun_base.pt",
+      "sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd"
+    },
+    "shiyun": {
+      "path": "models/shiyun.pt",
+      "sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    }
+  },
+  "sha256": [
+    "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+    "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+    "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+    "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  ],
+  "mutation": {
+    "global_strength": 0.12,
+    "line_strength": 0.2,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8,
+    "editable_fraction": 0.35
+  },
+  "writing_temperature": 0.9,
+  "mutation_algorithm": "sparse-latent-v1",
+  "inference_source_sha256": {
+    "shiyun/__init__.py": "1c1a81a9bfd76977e90c375460143fc3e0df7efa943cfab431329b373b0f39ec",
+    "shiyun/cloud.py": "60281dbd7115f33f657951fcb8b60d26f0cd57e9b3fcf3cf3def7a40b3b4eb04",
+    "shiyun/data.py": "2e10a10171841ece8421444e17f06c8d5073d2d5cbc0248dfa99c6168c73f8fe",
+    "shiyun/generate.py": "4a8fd1ddc7980a265122302e186cc6ef16c47af47a4ec623dfa3a67d6653c6ad",
+    "shiyun/model.py": "840256a1abd6a900042ccd56bf3f4f004950b6f11b24b6df3c35ad35de2bb00b"
+  },
+  "evaluation_source_sha256": {
+    "scripts/evaluate.py": "9727587c5d9967739e3933d882d590ea8454a37aa315cda80ac445dfcc311c34",
+    "scripts/train.py": "389f638e7fd3f8863a5c78689f85a1eef6fc5405d5db8fb9dd9e89d4ab6bcef1"
+  },
+  "evaluation_protocol": {
+    "split": "test",
+    "main_mutation_samples": 24,
+    "noise_sensitivity_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "constraint_cases": 6,
+    "base_stage": "writing_only"
+  },
+  "data_manifest_sha256": "464b5ef615a9a588f01545a39089f38e712bfd416183be25118f6a36de4b0de0"
+}

@@ -1,0 +1,586 @@
+[
+  {
+    "original": "晓望燕云正雪天\n闭门毡帐恣高眠\n内家遗钞三千锭\n添赐三宫日用钱",
+    "poem": "晓望燕云正雪天\n闭门蒲帐暂高眠\n仙家遗钞三千字\n添赐三宫不用钱",
+    "lines": [
+      "晓望燕云正雪天",
+      "闭门蒲帐暂高眠",
+      "仙家遗钞三千字",
+      "添赐三宫不用钱"
+    ],
+    "decoder_score": -2.167483057294573,
+    "base_nll": 5.278285026550293,
+    "similarity": 0.949176549911499,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.17857142857142858,
+    "selection_score": -4.880494816643851,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "多谢芳罇与献酬\n只将万斛醉吾愁\n春花来作人间梦\n梦到鸦啼不得留",
+    "poem": "多谢芳罇与奉酬\n只将万斛醉吾愁\n春花来作空中去\n梦到鸦啼不得留",
+    "lines": [
+      "多谢芳罇与奉酬",
+      "只将万斛醉吾愁",
+      "春花来作空中去",
+      "梦到鸦啼不得留"
+    ],
+    "decoder_score": -1.3480040686471122,
+    "base_nll": 4.682483196258545,
+    "similarity": 0.9817479252815247,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.14285714285714285,
+    "selection_score": -4.146428323473249,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "竞渡深悲千载冤\n忠魂一去讵能还\n国亡身殒今何有\n只有离骚在世间",
+    "poem": "竞渡深悲千载冤\n忠魂一去不能期\n身亡身殒如何事\n只有离骚在世间",
+    "lines": [
+      "竞渡深悲千载冤",
+      "忠魂一去不能期",
+      "身亡身殒如何事",
+      "只有离骚在世间"
+    ],
+    "decoder_score": -1.7305876868111747,
+    "base_nll": 4.526946067810059,
+    "similarity": 0.9688427448272705,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.17857142857142858,
+    "selection_score": -4.04788859639849,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "红绿分佳果\n丹青让好辞\n遥怜霜落叶\n岸帻坐题诗",
+    "poem": "红绿分佳果\n丹青比好留\n相如霜落叶\n岸帻坐题诗",
+    "lines": [
+      "红绿分佳果",
+      "丹青比好留",
+      "相如霜落叶",
+      "岸帻坐题诗"
+    ],
+    "decoder_score": -1.7214536666870117,
+    "base_nll": 5.08992862701416,
+    "similarity": 0.9586958885192871,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.2,
+    "selection_score": -4.611189966201782,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "此日梅花剩足依\n明年归只咏公诗\n不堪霸水匆匆别\n待寄越膏重觅辞",
+    "poem": "此日梅花剩足依\n明年邂逅话公诗\n不堪霸水莫匆匆\n待寄越膏为觅辞",
+    "lines": [
+      "此日梅花剩足依",
+      "明年邂逅话公诗",
+      "不堪霸水莫匆匆",
+      "待寄越膏为觅辞"
+    ],
+    "decoder_score": -2.39496340070452,
+    "base_nll": 5.496681213378906,
+    "similarity": 0.9535083174705505,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.21428571428571427,
+    "selection_score": -5.11883335522243,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "落花残絮忆西园\n寒食归心似纸鸢\n无复御廊分冷食\n又看茅屋禁清烟",
+    "poem": "落花残絮忆东园\n寒食心船笑纸心\n只复御廊寒似酒\n又看茅屋晚清烟",
+    "lines": [
+      "落花残絮忆东园",
+      "寒食心船笑纸心",
+      "只复御廊寒似酒",
+      "又看茅屋晚清烟"
+    ],
+    "decoder_score": -2.138315882001604,
+    "base_nll": 5.656367778778076,
+    "similarity": 0.9456746578216553,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.35714285714285715,
+    "selection_score": -5.23771829196385,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "祖师关棙子\n幽隐罕人知\n不是悟心者\n如何举向伊",
+    "poem": "祖师关棙子\n幽隐本人知\n不是悟心者\n如何须与伊",
+    "lines": [
+      "祖师关棙子",
+      "幽隐本人知",
+      "不是悟心者",
+      "如何须与伊"
+    ],
+    "decoder_score": -2.093278503417969,
+    "base_nll": 4.541189193725586,
+    "similarity": 0.9469116926193237,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.15,
+    "selection_score": -4.142651615142822,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  {
+    "original": "归来手接一封书\n累幅春冰字字珠\n便欲篮舆从此去\n好风吹过烛溪湖",
+    "poem": "归来手接一封书\n累幅冰花字字珠\n聊欲篮舆从此去\n好风吹过一溪湖",
+    "lines": [
+      "归来手接一封书",
+      "累幅冰花字字珠",
+      "聊欲篮舆从此去",
+      "好风吹过一溪湖"
+    ],
+    "decoder_score": -1.7618637084960938,
+    "base_nll": 4.619365215301514,
+    "similarity": 0.9689418077468872,
+    "repeat_ratio": 0.0,
+    "edit_ratio": 0.14285714285714285,
+    "selection_score": -4.1556341825212755,
+    "seed": 0,
+    "matrix_shape": [
+      5,
+      64
+    ],
+    "mutation_algorithm": "sparse-latent-v1",
+    "editable_positions": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "matrix": null,
+    "matrix_sha256": "30fbf1ab340121c19ccee734797375de23293664fe0f351fd0133bab4497726a",
+    "mutation_config": {
+      "global_strength": 0.12,
+      "line_strength": 0.2,
+      "min_change_ratio": 0.12,
+      "max_change_ratio": 0.6,
+      "beam_size": 8,
+      "editable_fraction": 0.35
+    },
+    "fixed": [],
+    "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  }
+]

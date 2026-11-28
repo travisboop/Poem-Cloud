@@ -1,0 +1,70 @@
+[
+  {
+    "poem": "新年三十六\n年年不作风\n快作诗人不\n乐知何如何",
+    "lines": [
+      "新年三十六",
+      "年年不作风",
+      "快作诗人不",
+      "乐知何如何"
+    ],
+    "decoder_score": -3.4384693145751952,
+    "base_nll": 3.982149839401245,
+    "similarity": 0.0,
+    "repeat_ratio": 0.0,
+    "edit_ratio": null,
+    "selection_score": -3.982149839401245,
+    "seed": 17,
+    "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+  },
+  {
+    "poem": "新年不见一\n年来不是江\n快去不知一\n乐天涯不可",
+    "lines": [
+      "新年不见一",
+      "年来不是江",
+      "快去不知一",
+      "乐天涯不可"
+    ],
+    "decoder_score": -3.679871368408203,
+    "base_nll": 4.168768882751465,
+    "similarity": 0.0,
+    "repeat_ratio": 0.0,
+    "edit_ratio": null,
+    "selection_score": -4.168768882751465,
+    "seed": 23,
+    "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+  },
+  {
+    "poem": "新年春日暮\n年华雪后风\n快马蹄轻不\n乐天西风吹",
+    "lines": [
+      "新年春日暮",
+      "年华雪后风",
+      "快马蹄轻不",
+      "乐天西风吹"
+    ],
+    "decoder_score": -3.4669090270996095,
+    "base_nll": 4.001483917236328,
+    "similarity": 0.0,
+    "repeat_ratio": 0.0,
+    "edit_ratio": null,
+    "selection_score": -4.001483917236328,
+    "seed": 47,
+    "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+  },
+  {
+    "poem": "新年三十二\n年诗不见人\n快一寸心不\n乐窝中不可",
+    "lines": [
+      "新年三十二",
+      "年诗不见人",
+      "快一寸心不",
+      "乐窝中不可"
+    ],
+    "decoder_score": -3.466160202026367,
+    "base_nll": 3.891765594482422,
+    "similarity": 0.0,
+    "repeat_ratio": 0.0,
+    "edit_ratio": null,
+    "selection_score": -3.891765594482422,
+    "seed": 59,
+    "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+  }
+]

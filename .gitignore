@@ -1,0 +1,27 @@
+# 本地运行环境与缓存
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+# 模型和可重建的完整语料
+*.pt
+*.pth
+checkpoints/
+data/*.npz
+data/*.jsonl
+data/raw/*
+!data/raw/LICENSE
+!data/raw/README.md
+# 本地重跑结果
+results/reproduced_*/
+results/reproduced_*.json
+reports/reproduced_*.json
+*.log
+# 本机配置
+.env
+.env.*
+# 本地打包产物
+*.zip

@@ -1,0 +1,22 @@
+{
+  "lstm.pt": {
+    "bytes": 15787384,
+    "sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95"
+  },
+  "rnn.pt": {
+    "bytes": 6221680,
+    "sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+  },
+  "shiyun.pt": {
+    "bytes": 31324822,
+    "sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  },
+  "shiyun_base.pt": {
+    "bytes": 31325948,
+    "sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd"
+  },
+  "shiyun_joint.pt": {
+    "bytes": 31324822,
+    "sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "poem": "新亭得佳士\n年华何所似\n快得江山清\n乐此不能寐",
+  "lines": [
+    "新亭得佳士",
+    "年华何所似",
+    "快得江山清",
+    "乐此不能寐"
+  ],
+  "decoder_score": -1.3760518074035644,
+  "base_nll": 4.3145270347595215,
+  "similarity": 0.0,
+  "repeat_ratio": 0.0,
+  "edit_ratio": null,
+  "selection_score": -4.3145270347595215,
+  "seed": 47,
+  "writing_temperature": 0.9,
+  "fixed": [
+    [
+      1,
+      1,
+      "新"
+    ],
+    [
+      2,
+      1,
+      "年"
+    ],
+    [
+      3,
+      1,
+      "快"
+    ],
+    [
+      4,
+      1,
+      "乐"
+    ]
+  ],
+  "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+}

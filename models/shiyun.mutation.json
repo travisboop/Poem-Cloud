@@ -1,0 +1,13 @@
+{
+  "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+  "mutation": {
+    "global_strength": 0.12,
+    "line_strength": 0.2,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8,
+    "editable_fraction": 0.35
+  },
+  "mutation_algorithm": "sparse-latent-v1",
+  "writing_temperature": 0.9
+}

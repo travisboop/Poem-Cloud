@@ -1,0 +1,26 @@
+{
+  "device": "cuda",
+  "torch": "2.6.0+cu124",
+  "parameters": 1525986,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "train_poems": 230837,
+  "valid_poems": 12948,
+  "config": {
+    "model": {
+      "kind": "rnn",
+      "embedding": 64,
+      "hidden": 128,
+      "layers": 1,
+      "dropout": 0.0
+    },
+    "batch_size": 512,
+    "learning_rate": 0.001,
+    "epochs": 60,
+    "patience": 8,
+    "weight_decay": 0.001,
+    "clip": 1.0,
+    "seed": 20261128,
+    "cpu_threads": 4
+  },
+  "source_sha256": "1342eef424b131db8fcb97426c9171d1c118386e998cde9bb09004b4424e1f33"
+}

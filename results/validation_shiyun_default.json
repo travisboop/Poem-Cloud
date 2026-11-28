@@ -1,0 +1,1243 @@
+{
+  "checkpoint": "models/shiyun_joint.pt",
+  "sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+  "split": "valid",
+  "mutation_config": {
+    "global_strength": 0.12,
+    "line_strength": 0.35,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8
+  },
+  "started_at_unix": 1795817384.4377244,
+  "evaluation_types": {
+    "language": "real_gt",
+    "constraints": "deterministic_contract",
+    "similarity": "self_supervised_proxy",
+    "poetic_quality": "not_human_rated"
+  },
+  "language": {
+    "nll": 5.445245755217607,
+    "accuracy": 0.1168319964621203,
+    "characters": 524608,
+    "ppl": 231.65420294630164
+  },
+  "constraint_cases": [
+    {
+      "poem": "新月初晴日\n秋深春雨多\n不知人不到\n夜半月明月",
+      "lines": [
+        "新月初晴日",
+        "秋深春雨多",
+        "不知人不到",
+        "夜半月明月"
+      ],
+      "decoder_score": -2.4879547119140626,
+      "base_nll": 3.1895687580108643,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.1895687580108643,
+      "seed": 20261128,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新诗诗句与谁同\n一夜春风一醉中\n今日相逢无一事\n不知何处是春月",
+      "lines": [
+        "新诗诗句与谁同",
+        "一夜春风一醉中",
+        "今日相逢无一事",
+        "不知何处是春月"
+      ],
+      "decoder_score": -2.300125394548689,
+      "base_nll": 2.758723258972168,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -2.758723258972168,
+      "seed": 20261129,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          7,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新诗三十载\n今日春风生\n我欲留佳客\n相逢醉一杯\n花开春色好\n花落月明明\n别后今何在\n西风一夜月",
+      "lines": [
+        "新诗三十载",
+        "今日春风生",
+        "我欲留佳客",
+        "相逢醉一杯",
+        "花开春色好",
+        "花落月明明",
+        "别后今何在",
+        "西风一夜月"
+      ],
+      "decoder_score": -2.350846862792969,
+      "base_nll": 2.989285707473755,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -2.989285707473755,
+      "seed": 20261130,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          8,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新春不见梅花\n落尽春风日日\n不见秋风吹月",
+      "lines": [
+        "新春不见梅花",
+        "落尽春风日日",
+        "不见秋风吹月"
+      ],
+      "decoder_score": -2.1317276424831815,
+      "base_nll": 2.855679988861084,
+      "similarity": 0.0,
+      "repeat_ratio": 0.05882352941176472,
+      "edit_ratio": null,
+      "selection_score": -2.943915282978731,
+      "seed": 20261131,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          6,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新秋不见梅花落花\n片帆春风吹月明月",
+      "lines": [
+        "新秋不见梅花落花",
+        "片帆春风吹月明月"
+      ],
+      "decoder_score": -2.139482021331787,
+      "base_nll": 2.7675702571868896,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -2.7675702571868896,
+      "seed": 20261132,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          8,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新春泄\n春雨春来早\n春风吹月",
+      "lines": [
+        "新春泄",
+        "春雨春来早",
+        "春风吹月"
+      ],
+      "decoder_score": -2.6621408462524414,
+      "base_nll": 3.702239751815796,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.702239751815796,
+      "seed": 20261133,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          4,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f",
+      "shape_correct": true,
+      "fixed_correct": true
+    }
+  ],
+  "acrostics": [
+    {
+      "poem": "新岁三年事\n年年五十年\n快心无一事\n乐事不如何",
+      "lines": [
+        "新岁三年事",
+        "年年五十年",
+        "快心无一事",
+        "乐事不如何"
+      ],
+      "decoder_score": -2.762352180480957,
+      "base_nll": 3.153142213821411,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.153142213821411,
+      "seed": 17,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新诗今日月\n年日不禁秋\n快意如何事\n乐天无限情",
+      "lines": [
+        "新诗今日月",
+        "年日不禁秋",
+        "快意如何事",
+        "乐天无限情"
+      ],
+      "decoder_score": -3.0259748458862306,
+      "base_nll": 3.7728989124298096,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.7728989124298096,
+      "seed": 23,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新年多少事\n年少日相逢\n快意如何事\n乐乡何处归",
+      "lines": [
+        "新年多少事",
+        "年少日相逢",
+        "快意如何事",
+        "乐乡何处归"
+      ],
+      "decoder_score": -2.9721162796020506,
+      "base_nll": 3.5809273719787598,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.5809273719787598,
+      "seed": 47,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新年多少客\n年少少年时\n快意如何事\n乐归不得归",
+      "lines": [
+        "新年多少客",
+        "年少少年时",
+        "快意如何事",
+        "乐归不得归"
+      ],
+      "decoder_score": -3.0611412048339846,
+      "base_nll": 3.4600346088409424,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.4600346088409424,
+      "seed": 59,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    }
+  ],
+  "mutations": [
+    {
+      "source_id": "0000b763498182fb7e3a",
+      "original": "晓望燕云正雪天\n闭门毡帐恣高眠\n内家遗钞三千锭\n添赐三宫日用钱",
+      "poem": "晓驾春光天欲红\n数椽坊帐坐闲轩\n内传遗老三金印\n更赐三宫日用钱",
+      "lines": [
+        "晓驾春光天欲红",
+        "数椽坊帐坐闲轩",
+        "内传遗老三金印",
+        "更赐三宫日用钱"
+      ],
+      "decoder_score": -1.6121531895228796,
+      "base_nll": 5.415839195251465,
+      "similarity": 0.9327647089958191,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -5.003593263626098,
+      "seed": 1000,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "a05b22a1c3c8fefef08b00935c91b88d3f385a8ff0e00f6f59295ff8f14f59f6",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0003b32fc9f9df3d7811",
+      "original": "多谢芳罇与献酬\n只将万斛醉吾愁\n春花来作人间梦\n梦到鸦啼不得留",
+      "poem": "多谢芳罇属阿谁\n只将百斛醉人愁\n春花又作山人梦\n几夜猿啼不肯开",
+      "lines": [
+        "多谢芳罇属阿谁",
+        "只将百斛醉人愁",
+        "春花又作山人梦",
+        "几夜猿啼不肯开"
+      ],
+      "decoder_score": -1.131117684500558,
+      "base_nll": 4.1750288009643555,
+      "similarity": 0.9266317486763,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.4642857142857143,
+      "selection_score": -3.6526767689841133,
+      "seed": 1001,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "9722709753ccf891821eacd3f839962b34e252962e38536d19385657a36f117b",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "000a6f6280bf66efd6f1",
+      "original": "竞渡深悲千载冤\n忠魂一去讵能还\n国亡身殒今何有\n只有离骚在世间",
+      "poem": "避春长啸万人黄\n为我鸿亡不暂忘\n国死已生今何有\n只有离骚在世间",
+      "lines": [
+        "避春长啸万人黄",
+        "为我鸿亡不暂忘",
+        "国死已生今何有",
+        "只有离骚在世间"
+      ],
+      "decoder_score": -1.8166807719639368,
+      "base_nll": 4.972222805023193,
+      "similarity": 0.9169238209724426,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.603328721182687,
+      "seed": 1002,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "37779b8b891deb239e85afe0a9c2f112e1ba64374b84b9789672cc2ea7818757",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0013af3d5be08147e2e4",
+      "original": "红绿分佳果\n丹青让好辞\n遥怜霜落叶\n岸帻坐题诗",
+      "poem": "红绿分佳处\n丹青荐且春\n自思秋叶落\n欹枕旧题诗",
+      "lines": [
+        "红绿分佳处",
+        "丹青荐且春",
+        "自思秋叶落",
+        "欹枕旧题诗"
+      ],
+      "decoder_score": -1.4346323966979981,
+      "base_nll": 4.840841293334961,
+      "similarity": 0.8550246953964233,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6,
+      "selection_score": -4.462016396522522,
+      "seed": 1003,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "047d5807d7a6884d6108f033546fab05297ffc792e35d8a0d466cc2539585892",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0037aa507b53db1cc7f6",
+      "original": "此日梅花剩足依\n明年归只咏公诗\n不堪霸水匆匆别\n待寄越膏重觅辞",
+      "poem": "此日梅花懒自长\n年年明月忆公诗\n不嗟一曲都愁去\n留待蓬莱重觅辞",
+      "lines": [
+        "此日梅花懒自长",
+        "年年明月忆公诗",
+        "不嗟一曲都愁去",
+        "留待蓬莱重觅辞"
+      ],
+      "decoder_score": -1.7642412185668945,
+      "base_nll": 4.705927848815918,
+      "similarity": 0.9121564626693726,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.332981718608311,
+      "seed": 1004,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "459737df1c055a7f5c7385d0d7f20c0d8bab6d90e27cc8497f58a42add223bc0",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00390d86c5ec7b6459e6",
+      "original": "落花残絮忆西园\n寒食归心似纸鸢\n无复御廊分冷食\n又看茅屋禁清烟",
+      "poem": "落落残花送故园\n寒潮病耳上鱼肠\n更深九月茅斋地\n又看茅屋禁清烟",
+      "lines": [
+        "落落残花送故园",
+        "寒潮病耳上鱼肠",
+        "更深九月茅斋地",
+        "又看茅屋禁清烟"
+      ],
+      "decoder_score": -1.7898768016270228,
+      "base_nll": 5.427804470062256,
+      "similarity": 0.8639969825744629,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -5.097231261389596,
+      "seed": 1005,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "e779ce2cac880324eba9b28ea3d871878b1c25ec6e01c470d2f202bd10e385e2",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0044b8f9aafaf2b0f5f3",
+      "original": "祖师关棙子\n幽隐罕人知\n不是悟心者\n如何举向伊",
+      "poem": "师师天一道\n幽远自知人\n不是知心者\n如何付与公",
+      "lines": [
+        "师师天一道",
+        "幽远自知人",
+        "不是知心者",
+        "如何付与公"
+      ],
+      "decoder_score": -1.0127899169921875,
+      "base_nll": 4.204073429107666,
+      "similarity": 0.8559330701828003,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6,
+      "selection_score": -3.7612454605102537,
+      "seed": 1006,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "e57808b593bc8aee85808b93dc7d4d4c86085924160e8c5edebe32e68832e65a",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00514785598980859a42",
+      "original": "归来手接一封书\n累幅春冰字字珠\n便欲篮舆从此去\n好风吹过烛溪湖",
+      "poem": "归来入手一封宫\n老眼黄金写画眉\n欲放篮舆从此去\n好风吹到菊花竿",
+      "lines": [
+        "归来入手一封宫",
+        "老眼黄金写画眉",
+        "欲放篮舆从此去",
+        "好风吹到菊花竿"
+      ],
+      "decoder_score": -1.148106302533831,
+      "base_nll": 4.263991355895996,
+      "similarity": 0.898411750793457,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.5714285714285714,
+      "selection_score": -3.7989064720698766,
+      "seed": 1007,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "a9bd0ce42c30991ee04c989c33da6c3902425668c1285b9059451fb146123d76",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "005242d671f29ba69181",
+      "original": "独搔短发坐更深\n夜雨书灯半欲阴\n近日病魔诗思涩\n一秋清句付蛩吟",
+      "poem": "独搔新月坐相宜\n夜夜残灯半半阴\n岁晚有心烦苦恼\n一秋清句寄寒声",
+      "lines": [
+        "独搔新月坐相宜",
+        "夜夜残灯半半阴",
+        "岁晚有心烦苦恼",
+        "一秋清句寄寒声"
+      ],
+      "decoder_score": -1.1562697546822684,
+      "base_nll": 4.399710178375244,
+      "similarity": 0.8984281420707703,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -3.9465509850638254,
+      "seed": 1008,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "bd9b985edf19483378bcd009a43733f69e608886b92ea1b77afa6e5ffc6aac27",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0056f4a2c9cd57fc9572",
+      "original": "一宫花渚漾涟漪\n俀堕鸦鬟出茧眉\n可料座中歌舞袖\n便将残节拂降旗",
+      "poem": "金陵花落水潺潺\n雨湿低腰蝶自青\n不用清风歌舞袖\n便将残节拂降旗",
+      "lines": [
+        "金陵花落水潺潺",
+        "雨湿低腰蝶自青",
+        "不用清风歌舞袖",
+        "便将残节拂降旗"
+      ],
+      "decoder_score": -1.8984884534563338,
+      "base_nll": 4.465639114379883,
+      "similarity": 0.9012565016746521,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.121550038201469,
+      "seed": 1009,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "653ad1db22364477633283e7d45a0ca734471529e876756b6446a7830be060ad",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "005e45b51a1edd09ed6d",
+      "original": "匝地浓云散晓风\n轻霜挟冷下长空\n攅峰叠嶂来无尽\n疑是舟行图画中",
+      "poem": "地绿阴晴晓昼晴\n轻和霜刃洒萧然\n千峰叠嶂空无尽\n自是西行图画中",
+      "lines": [
+        "地绿阴晴晓昼晴",
+        "轻和霜刃洒萧然",
+        "千峰叠嶂空无尽",
+        "自是西行图画中"
+      ],
+      "decoder_score": -1.453892707824707,
+      "base_nll": 4.741513252258301,
+      "similarity": 0.9025697112083435,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.329684246608189,
+      "seed": 1010,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "568a2fb2bb32b167ac66872b68f6be288684fe6d1d0cee3d5b99b71f949416a5",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "0064936c5d8531650dde",
+      "original": "久病多愁易老身\n尘容衰鬓不长新\n早须置我山岩里\n不是麒麟合上人",
+      "poem": "久病无人鬓已痴\n鬓毛衰飒未成残\n却当休问山岩去\n不是麒麟住上人",
+      "lines": [
+        "久病无人鬓已痴",
+        "鬓毛衰飒未成残",
+        "却当休问山岩去",
+        "不是麒麟住上人"
+      ],
+      "decoder_score": -1.399721418108259,
+      "base_nll": 4.264360427856445,
+      "similarity": 0.9106811881065369,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -3.8379165472303116,
+      "seed": 1011,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "26f6317052184860b91ebc859104f8cd0943379345da4a8614c1cff9011d847d",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00a6e82692eb0704522e",
+      "original": "行穿老桧千寻影\n归受凉荷十里风\n从此胜游萦客梦\n梦随黄鹄下云空",
+      "poem": "过屋千山作绝香\n未妨风露满家秋\n从教远俗萦客梦\n梦随黄鹄下云空",
+      "lines": [
+        "过屋千山作绝香",
+        "未妨风露满家秋",
+        "从教远俗萦客梦",
+        "梦随黄鹄下云空"
+      ],
+      "decoder_score": -2.0940772465297153,
+      "base_nll": 5.078463077545166,
+      "similarity": 0.8606342077255249,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.796210155487061,
+      "seed": 1012,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "2668d7f17c7d7f06d8d58152ca71ad457af0db3f445f3f5f7cf40196e015ed2c",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00a7b58c48328ff6b321",
+      "original": "轻寒惨惨透衾罗\n玉箭铜壶漏水多\n常是未明供御服\n梦回频问夜如何",
+      "poem": "淡云轻湿日峥嵘\n玉筯金波水有春\n终日不宜供御服\n梦回频问夜如何",
+      "lines": [
+        "淡云轻湿日峥嵘",
+        "玉筯金波水有春",
+        "终日不宜供御服",
+        "梦回频问夜如何"
+      ],
+      "decoder_score": -1.9948737280709403,
+      "base_nll": 4.62360954284668,
+      "similarity": 0.9216954708099365,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.277627082552229,
+      "seed": 1013,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "54ea9f5a1a41d712a25b26745aae5640a614cfa2a5f86af790c09d561da45f32",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00a920d6c02f2a46f3c5",
+      "original": "霏霏透隙上承尘\n想见园林玉树春\n明日银杯随宝马\n城东应有探梅人",
+      "poem": "霏霏圆白出方前\n更作宫花草树花\n一日玉壶都彩马\n东东应有探梅人",
+      "lines": [
+        "霏霏圆白出方前",
+        "更作宫花草树花",
+        "一日玉壶都彩马",
+        "东东应有探梅人"
+      ],
+      "decoder_score": -1.8011377879551478,
+      "base_nll": 4.970553398132324,
+      "similarity": 0.8925107717514038,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.61885830606733,
+      "seed": 1014,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "031eeaa5b5641efb1f9037477456d228e744a617faaa58835971d96b6f8b369d",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00bc4d82a602c0f73fb8",
+      "original": "少年白帝死如生\n但为云长也自荣\n龙虎已分南北路\n英雄无计与年争",
+      "poem": "昔年白马如如死\n不作长沙自自荣\n龙虎已从东海路\n英雄无计与春愁",
+      "lines": [
+        "昔年白马如如死",
+        "不作长沙自自荣",
+        "龙虎已从东海路",
+        "英雄无计与春愁"
+      ],
+      "decoder_score": -1.2586461475917272,
+      "base_nll": 4.298086166381836,
+      "similarity": 0.9342200756072998,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.5,
+      "selection_score": -3.799507028034755,
+      "seed": 1015,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "880e95e1e9287e394a391394491867bb5e268d58290dfd59154e506cd644cf47",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00bc9d06dd81e3706749",
+      "original": "德香薰郁书银笔\n句法清新夺锦袍\n卓荦斗南推第一\n才名借甚继三豪",
+      "poem": "郁郁香严卷麈巾\n有诗妙彩强千金\n摩挲北南推第一\n才名借甚继三豪",
+      "lines": [
+        "郁郁香严卷麈巾",
+        "有诗妙彩强千金",
+        "摩挲北南推第一",
+        "才名借甚继三豪"
+      ],
+      "decoder_score": -2.4960011073521207,
+      "base_nll": 5.8081560134887695,
+      "similarity": 0.9146921038627625,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -5.542945353644234,
+      "seed": 1016,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "e29e85e4886687bff72479ae85e315139701e062a2e21a21d674dbfb40f1c028",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00c394f2a866662f50d4",
+      "original": "秋月弄长江\n平地点远岫\n赞府诗句中\n字字江山秀",
+      "poem": "秋月映长江\n平生雾自低\n圣公诗句外\n一字树山川",
+      "lines": [
+        "秋月映长江",
+        "平生雾自低",
+        "圣公诗句外",
+        "一字树山川"
+      ],
+      "decoder_score": -1.110929584503174,
+      "base_nll": 5.011997699737549,
+      "similarity": 0.8817508220672607,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.55,
+      "selection_score": -4.5482364797592165,
+      "seed": 1017,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "00c8a306567faf5b6dcf00b767eccd46fba6e7507edc5b3f916f3a92df75ea41",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00c91bb7469cae7ec858",
+      "original": "未办同穿荦确行\n西风挥手最关情\n只应勃窣喧卑里\n认得峰头啸月声",
+      "poem": "未办寻根出策勋\n西风挥手属深心\n不须缥缈喧卑市\n试得峰头夜月声",
+      "lines": [
+        "未办寻根出策勋",
+        "西风挥手属深心",
+        "不须缥缈喧卑市",
+        "试得峰头夜月声"
+      ],
+      "decoder_score": -1.3904692786080497,
+      "base_nll": 5.026412487030029,
+      "similarity": 0.8905348181724548,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.5357142857142857,
+      "selection_score": -4.593269309997559,
+      "seed": 1018,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "00545a98a692346845fa657d4ca8728e666f9b62ddf3961cb8b5157939d81dd1",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00cb8299021a67e6b8c1",
+      "original": "仙山草木锁卿云\n不到花平不离尘\n十丈牡丹如锦盖\n人间姚魏却争春",
+      "poem": "山宫草木锁重尘\n却到春光不战尘\n五百炼丹红首紫\n人间万里似争春",
+      "lines": [
+        "山宫草木锁重尘",
+        "却到春光不战尘",
+        "五百炼丹红首紫",
+        "人间万里似争春"
+      ],
+      "decoder_score": -1.405318123953683,
+      "base_nll": 4.801851749420166,
+      "similarity": 0.8690263032913208,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.409571282523019,
+      "seed": 1019,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "b4ca80b86eaf5ae60abc870753906972503c9de483aa6b999fb90d76bec0d743",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00cff563772b7f3e0988",
+      "original": "寂寞东篱嗅落英\n渊明止酒任天真\n江州无复王弘惠\n一斛葡萄頼故人",
+      "poem": "寂寞柴桑菊似黄\n渊明心上似如之\n江山直道当灵范\n一把葡萄頼故人",
+      "lines": [
+        "寂寞柴桑菊似黄",
+        "渊明心上似如之",
+        "江山直道当灵范",
+        "一把葡萄頼故人"
+      ],
+      "decoder_score": -1.681718008858817,
+      "base_nll": 4.918529033660889,
+      "similarity": 0.8746475577354431,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.563211545944214,
+      "seed": 1020,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "e6046e81eb3885043f79ce41741f91df3fe3edd66c23efffc63bcfe3c53dd7ba",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00dc2dcb73c53afb09b4",
+      "original": "蔌蔌藤花满石床\n道人端坐受生香\n海棠枝上鶑啼处\n二十年前事未忘",
+      "poem": "袅袅黄花卧石堂\n道人端坐不成香\n青天别树鶑啼处\n十二年前事未忘",
+      "lines": [
+        "袅袅黄花卧石堂",
+        "道人端坐不成香",
+        "青天别树鶑啼处",
+        "十二年前事未忘"
+      ],
+      "decoder_score": -1.2207768304007394,
+      "base_nll": 4.1048431396484375,
+      "similarity": 0.8892247080802917,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.4642857142857143,
+      "selection_score": -3.6258656120300294,
+      "seed": 1021,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "7d5c7b1edc4c356b5a352ed493908fe8cad628a362571daeec720d5c56cd4516",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00de9b5fa3e1265eaf0f",
+      "original": "日干夕惕自惺惺\n切实工夫在性情\n千古相传真要法\n圣贤元共此心灵",
+      "poem": "日日骎骎要自真\n自怜荣利自心情\n千年传说知真法\n圣贤元共此心灵",
+      "lines": [
+        "日日骎骎要自真",
+        "自怜荣利自心情",
+        "千年传说知真法",
+        "圣贤元共此心灵"
+      ],
+      "decoder_score": -1.9338545118059431,
+      "base_nll": 4.84403133392334,
+      "similarity": 0.8819687962532043,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6071428571428571,
+      "selection_score": -4.520677330834525,
+      "seed": 1022,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "66af4918fc8c5f6b49a19a934f01bd7d260a746ef8dbbcd62590766b439f1858",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "source_id": "00e47e354ec5e14cfbfc",
+      "original": "浆寒饮一石\n蜜液和岩桂\n心渴望天南\n星河灿垂地",
+      "poem": "寒食饮一石\n金兰照丹桂\n形心日南海\n星斗灿垂地",
+      "lines": [
+        "寒食饮一石",
+        "金兰照丹桂",
+        "形心日南海",
+        "星斗灿垂地"
+      ],
+      "decoder_score": -1.772243118286133,
+      "base_nll": 5.606701850891113,
+      "similarity": 0.9322734475135803,
+      "repeat_ratio": 0.0,
+      "edit_ratio": 0.6,
+      "selection_score": -5.216719560623169,
+      "seed": 1023,
+      "matrix_shape": [
+        5,
+        64
+      ],
+      "matrix": null,
+      "matrix_sha256": "26a7011b1d0859c8f7a88b3b4f7fb5c2246715546e8a1b6eda4bb1ddab89bb3d",
+      "mutation_config": {
+        "global_strength": 0.12,
+        "line_strength": 0.35,
+        "min_change_ratio": 0.12,
+        "max_change_ratio": 0.6,
+        "beam_size": 8
+      },
+      "fixed": [],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    }
+  ],
+  "replay": {
+    "same_seed_equal": true,
+    "seed_matrix_equal": true,
+    "different_from_original": true
+  },
+  "noise_sensitivity": {
+    "source_id": "0000b763498182fb7e3a",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "poems": [
+      "晓望天花远雪天\n数衾金屋暂徘徊\n中间名史题千尺\n更赐三宫日用钱",
+      "晓翼天风不落天\n闭门毡帐自高眠\n园中卜药千金络\n更映三宫不一钱",
+      "晓来天上不风天\n闭户床床独步眠\n山庙遗编三尺锦\n新添三宫日用钱",
+      "风重云归暮霭天\n闭门毡帐自歌眠\n内园有启新碑藓\n新赐三宫尽日钱",
+      "夕阳飞雁正云天\n闭户旌旗坐独眠\n佳府有经三百刻\n更赐三宫日用钱",
+      "晓驾天风不见天\n闭门毡帐坐闲斟\n仙人有药经千尺\n更赐金炉日用钱",
+      "晓日游风不见天\n数围毡帐坐闲轩\n山居遗稿开黄叶\n待赐三宫日用钱",
+      "晓望南风不见天\n闭门书枕坐徘徊\n家贫百炼供三尺\n更赐三宫日用钱",
+      "晓来天外春如雪\n闭户牙舆罢坐闲\n内院遗编三点锦\n新赐三宫日用钱",
+      "晓近天台不落天\n闭门灯下读魂闲\n内间三品黄金屋\n待赐三宫日用钱"
+    ],
+    "unique_outputs": 10,
+    "total": 10
+  },
+  "mutation_summary": {
+    "n": 24,
+    "mean_similarity": 0.8965815777579943,
+    "mean_edit_ratio": 0.5830357142857142,
+    "mean_base_nll": 4.790424486001332,
+    "mean_repeat_ratio": 0.0,
+    "all_changed": true
+  },
+  "finished_at_unix": 1795817388.8458035,
+  "constraints": {
+    "cases": 6,
+    "shape_pass": 6,
+    "fixed_pass": 6
+  }
+}

@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>诗云 · 一首诗的生长</title>
+<style>
+:root{--paper:#f6f3eb;--ink:#203e40;--muted:#778580;--line:#dce0d5;--accent:#b88145;--white:#fffef9}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:10px 16px;background:var(--white);color:var(--ink)}button:hover{border-color:var(--accent)}button.primary{background:var(--ink);color:white;border-color:var(--ink)}button:disabled{opacity:.4;cursor:not-allowed}body.is-busy button:disabled{cursor:wait}header{height:94px;padding:20px 36px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:18px;align-items:center}.seal{border:1px solid var(--accent);color:var(--accent);padding:4px 9px;font:26px/1.2 "Songti SC",serif}.brand h1{font:30px/1.1 "Songti SC","Noto Serif CJK SC",serif;margin:0}.brand p{margin:4px 0 0;font-size:12px;color:var(--muted);letter-spacing:3px}.badge{font-size:12px;color:var(--muted)}.layout{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 94px)}aside{padding:26px 24px;border-right:1px solid var(--line);background:#f0eee5}.tabs{display:flex;border-bottom:1px solid #d1d7ca;margin-bottom:24px;gap:18px}.tab{padding:0 0 9px;border:0;border-radius:0;background:none;color:var(--muted)}.tab.active{color:var(--ink);border-bottom:2px solid var(--ink)}label{display:block;font-size:12px;color:var(--muted);margin:15px 0 6px}.row{display:flex;gap:12px}.row>div{flex:1;min-width:0}input,textarea{width:100%;background:var(--white);border:1px solid var(--line);border-radius:7px;color:var(--ink);padding:9px 10px;outline:none}input:focus,textarea:focus{border-color:var(--accent)}textarea{resize:vertical;line-height:1.9}.hint{font-size:11px;color:var(--muted);margin:6px 0 14px}.wide{width:100%;margin-top:14px}.panel[hidden]{display:none}.model-note{font-size:11px;color:var(--muted);margin-top:24px;border-top:1px solid var(--line);padding-top:18px}main{min-width:0;position:relative;padding:25px 30px}.toolbar{display:flex;gap:18px;align-items:center;justify-content:space-between}.toolbar h2{font:20px "Songti SC",serif;margin:0}.toolbar .tools{display:flex;gap:8px;align-items:center}.small{font-size:12px;padding:6px 11px}.stage{display:grid;grid-template-columns:minmax(0,1fr) 260px;height:calc(100vh - 210px);min-height:530px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#fffdf6 0%,#f6f3eb 70%);border-radius:16px;margin-top:15px}.stage:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #e7e8df;border-radius:16px}#graph{width:100%;height:100%;touch-action:none;cursor:grab}#graph:active{cursor:grabbing}.edge{stroke:#97aaa0;stroke-width:1;opacity:.38;fill:none}.edge.path{stroke:var(--accent);stroke-width:1.8;opacity:.8}.node circle{stroke:var(--paper);stroke-width:3;cursor:pointer;transition:r .15s}.node:hover circle{stroke:var(--accent)}.node text{font:13px "Songti SC",serif;fill:#45605c;pointer-events:none}.node.selected circle{stroke:#b88145;stroke-width:3}.node.selected text{fill:var(--ink);font-weight:bold}.ring{fill:none;stroke:#e2e6dc;stroke-dasharray:3 8}.poem-card{position:relative;align-self:end;width:auto;margin:22px 22px 22px 0;padding:22px 25px;background:#fffef9ed;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 35px #203e4008}.poem-card .number{font-size:10px;letter-spacing:2px;color:var(--accent)}#poemText{font:22px/2.0 "Songti SC","Noto Serif CJK SC",serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;max-height:300px;overflow:auto}#nodeMeta{font-size:11px;color:var(--muted)}.stats{position:absolute;left:22px;bottom:22px;display:flex;gap:24px}.stat b{font:26px "Songti SC",serif}.stat span{display:block;font-size:10px;color:var(--muted)}.empty{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);text-align:center;color:var(--muted);width:80%}.empty b{font:28px "Songti SC",serif;color:var(--ink)}.toast{min-height:25px;font-size:12px;color:var(--muted);margin-top:10px}.toast.error{color:#a23e32}footer{font-size:10px;color:var(--muted);display:flex;justify-content:space-between;margin-top:10px}.slider{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}.slider input{width:75px;padding:0}.offline{background:#eee6d5;border-radius:4px;padding:2px 7px;color:#92794e}@media(max-width:950px){.layout{grid-template-columns:260px 1fr}aside{padding:24px 18px}main{padding:22px 16px}.stage{grid-template-columns:minmax(0,1fr) 210px}.poem-card{width:auto;margin:16px 16px 16px 0;padding:16px}.toolbar{gap:10px;align-items:flex-start}.toolbar .tools{flex-wrap:wrap;justify-content:flex-end}.slider{display:none}#poemText{font-size:19px}}@media(max-width:700px){header{padding:18px;height:82px}.layout{display:block}aside{border-right:0;border-bottom:1px solid var(--line)}.stage{display:block;height:auto;min-height:0}#graph{display:block;height:360px}.node text{display:none}.node.selected text{display:block}.poem-card{position:relative;right:auto;bottom:auto;width:auto!important;margin:0 16px 16px}.stats{position:relative;left:auto;bottom:auto;margin:16px}.model-note{display:none}.poem-card{width:190px}.badge{font-size:10px}.stats{gap:14px}.toolbar h2{font-size:18px;white-space:nowrap}}
+.connection-notice{padding:14px;border:1px solid #d9c8aa;border-radius:8px;background:#fbf5e8;font-size:12px;margin-bottom:22px}.connection-notice p{margin:7px 0 12px}.open-app{display:block;padding:10px 12px;border-radius:7px;background:var(--ink);color:white;text-decoration:none;text-align:center}.connection-notice code{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="seal">诗</div><div><h1>诗云</h1><p>让一首诗，生长成一片诗云</p></div></div><div class="badge" id="modeBadge">一首诗的生长</div></header>
+<div class="layout"><aside>
+<section id="connectionNotice" class="connection-notice" hidden aria-live="polite">
+<strong id="connectionTitle"></strong><p id="connectionText"></p>
+<a id="openApplication" class="open-app" href="http://127.0.0.1:18765/">打开可生成版本</a>
+<button id="reconnectButton" class="small wide" hidden>重新连接</button>
+</section>
+<div class="tabs" role="tablist" aria-label="创作方式">
+  <button class="tab" id="writeTab" data-tab="write" role="tab" aria-controls="writePanel" aria-selected="false">写诗</button>
+  <button class="tab active" id="growTab" data-tab="grow" role="tab" aria-controls="growPanel" aria-selected="true">生成诗云</button>
+</div>
+<div class="panel" id="writePanel" role="tabpanel" aria-labelledby="writeTab" hidden>
+  <div class="row">
+    <div><label for="rows">行数</label><input id="rows" type="number" min="1" step="1" value="4"></div>
+    <div><label for="width">每行字数</label><input id="width" type="number" min="1" step="1" value="5"></div>
+  </div>
+  <label for="fixed">指定位置的字</label>
+  <textarea id="fixed" rows="4">1,1,新
+2,1,年
+3,1,快
+4,1,乐</textarea>
+  <p class="hint">每行填写「行号，字序，字」，从 1 开始。留空即可自由作诗。</p>
+  <button id="writeButton" class="primary wide">写一首诗</button>
+</div>
+<div class="panel" id="growPanel" role="tabpanel" aria-labelledby="growTab">
+  <label for="rootPoem">根诗</label>
+  <textarea id="rootPoem" rows="5" placeholder="输入一首诗，以换行或标点分句">新亭得佳士
+年华何所似
+快得江山清
+乐此不能寐</textarea>
+  <div class="row">
+    <div><label for="branches">每次分支数</label><input id="branches" type="number" min="1" step="1" value="3"></div>
+    <div><label for="generations">代数</label><input id="generations" type="number" min="0" step="1" value="3"></div>
+  </div>
+  <label for="growSeed">种子</label><input id="growSeed" type="text" inputmode="numeric" value="20261128">
+  <p class="hint">根诗为第 0 代。分支数、代数不设上限；相同根诗、参数和种子可重现结果。</p>
+  <button id="growButton" class="primary wide">生成诗云</button>
+  <button id="stopButton" class="wide" hidden>停止生成</button>
+</div>
+<div class="model-note">点击节点阅读诗句，也可以将其中一首设为根诗，生成新的诗云。</div>
+</aside><main>
+<div class="toolbar"><h2>一首诗的轨迹</h2><div class="tools">
+  <label class="slider">展示代数 <input id="depthFilter" type="range" min="0" max="0" value="0"></label>
+  <button id="resetView" class="small">居中</button>
+</div></div>
+<div class="stage">
+  <svg id="graph" role="img" aria-label="诗歌谱系交互图"><g id="viewport"></g></svg>
+  <div class="empty" id="empty"><b>从一首诗开始</b><p>输入根诗，生成属于你的诗云。</p></div>
+  <div class="poem-card" id="poemCard" hidden><div class="number" id="poemNumber"></div><div id="poemText"></div><div id="nodeMeta"></div><button id="useAsRoot" class="small wide">设为根诗</button></div>
+  <div class="stats"><div class="stat"><b id="nodeCount">0</b><span>首不同的诗</span></div><div class="stat"><b id="maxDepth">0</b><span>代生长</span></div></div>
+</div>
+<div class="toast" id="status" role="status" aria-live="polite">拖动平移，滚轮缩放；点击节点阅读诗句。</div>
+<footer><span>每一次变化，都可以重现。</span><span>诗云 / 第四次作业</span></footer>
+</main></div>
+<script id="embeddedCloud" type="application/json">{"schema_version": 1, "root": "0bb979773fc0b7e8", "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "rng": "NumPy PCG64/default_rng; normal matrix float64; little-endian SHA256", "config": {"branching": 3, "depth": 3, "seed": 20261128, "max_nodes": 40, "attempts_per_child": 6, "minimum_parent_similarity": 0.45, "minimum_root_similarity": 0.25, "mutation": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]]}, "statistics": {"nodes": 40, "attempts": 40, "rejected": {"duplicate": 1, "similarity": 0, "repetition": 0, "fluency": 0}, "per_depth": {"0": 1, "1": 3, "2": 9, "3": 27}}, "nodes": [{"id": "0bb979773fc0b7e8", "parent": null, "poem": "新亭得佳士\n年华何所似\n快得江山清\n乐此不能寐", "depth": 0, "seed": null, "root_similarity": 1.0, "similarity": 1.0, "accepted_children": 3}, {"poem": "新亭得佳士\n年华何所爱\n快得江山清\n乐事不能寐", "lines": ["新亭得佳士", "年华何所爱", "快得江山清", "乐事不能寐"], "decoder_score": -1.332968521118164, "base_nll": 4.282183647155762, "similarity": 0.969878613948822, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.758726034164429, "seed": 8172612802895989, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [1, 5], [2, 3], [2, 5], [3, 3], [4, 2]], "matrix": null, "matrix_sha256": "43a3135e21da1e5b0c12b887ec1c8d1724494994e86a6a9d9553b7df5c1f98dd", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "b31144551f02a6f5", "parent": "0bb979773fc0b7e8", "depth": 1, "root_similarity": 0.9698786735534668, "accepted_children": 3}, {"poem": "新亭得佳士\n年华何所惜\n快得江山清\n乐此不能觉", "lines": ["新亭得佳士", "年华何所惜", "快得江山清", "乐此不能觉"], "decoder_score": -1.4692316055297852, "base_nll": 4.435910701751709, "similarity": 0.9850514531135559, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.920754280090332, "seed": 6089039372794202, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [2, 5], [3, 2], [3, 4], [4, 3], [4, 5]], "matrix": null, "matrix_sha256": "dc10eb6149817abde2f4cffc1665e97d57039b7b617da0c4ab3bf7ea94ec7007", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "e4309dd910932c0b", "parent": "0bb979773fc0b7e8", "depth": 1, "root_similarity": 0.9850514531135559, "accepted_children": 3}, {"poem": "新亭得佳句\n年华何所似\n快得江山清\n乐此不能息", "lines": ["新亭得佳句", "年华何所似", "快得江山清", "乐此不能息"], "decoder_score": -1.436972427368164, "base_nll": 4.286670684814453, "similarity": 0.975875198841095, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.7740163898468015, "seed": 6039187807478008, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [4, 5]], "matrix": null, "matrix_sha256": "49bfbf312bfbfe85bb0c70489547d9a834289ca9de6ca259de837e8e059689ea", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "5aacdf5c294f1124", "parent": "0bb979773fc0b7e8", "depth": 1, "root_similarity": 0.9758752584457397, "accepted_children": 3}, {"poem": "新亭得佳士\n年华岂所爱\n快得江山清\n乐事不能觉", "lines": ["新亭得佳士", "年华岂所爱", "快得江山清", "乐事不能觉"], "decoder_score": -1.2101730346679687, "base_nll": 4.482725620269775, "similarity": 0.9766159057617188, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.935458850860596, "seed": 3745096444843923, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[2, 3], [2, 5], [3, 2], [4, 2], [4, 3], [4, 5]], "matrix": null, "matrix_sha256": "5428a30406d36cd5750118219d8d034f61399c282a003e7ca1996b8ec2f0799a", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "4ddcd7fb9bf110e2", "parent": "b31144551f02a6f5", "depth": 2, "root_similarity": 0.9512876272201538, "accepted_children": 3}, {"poem": "新亭得佳士\n年华何所爱\n快得江山清\n乐事那不寐", "lines": ["新亭得佳士", "年华何所爱", "快得江山清", "乐事那不寐"], "decoder_score": -1.1803595542907714, "base_nll": 4.448955059051514, "similarity": 0.990556001663208, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.886064190864563, "seed": 3803397993305910, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [2, 2], [2, 3], [4, 3], [4, 4]], "matrix": null, "matrix_sha256": "98911ceb70f8b01308b6a2282f7b7059eb0ad1ac214168701538d47c39a4e80f", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "37e763665ace0051", "parent": "b31144551f02a6f5", "depth": 2, "root_similarity": 0.9644774794578552, "accepted_children": 3}, {"poem": "新亭得佳士\n年华何所爱\n快得江湖姿\n乐事不能寐", "lines": ["新亭得佳士", "年华何所爱", "快得江湖姿", "乐事不能寐"], "decoder_score": -1.3543586730957031, "base_nll": 4.358334541320801, "similarity": 0.9846879839897156, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.826237955093384, "seed": 8389177444487181, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [2, 2], [2, 5], [3, 2], [3, 4], [3, 5]], "matrix": null, "matrix_sha256": "695381cc536e9b4b4912d5f0cafa5dd4bacee36f9a71742df46f703d4bcf6ee5", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "3ec81952144ca91d", "parent": "b31144551f02a6f5", "depth": 2, "root_similarity": 0.9600692987442017, "accepted_children": 3}, {"poem": "新亭得佳句\n年华何所惜\n快得江山清\n乐此不能寐", "lines": ["新亭得佳句", "年华何所惜", "快得江山清", "乐此不能寐"], "decoder_score": -1.2144110679626465, "base_nll": 4.150984287261963, "similarity": 0.9770407676696777, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.6040133333206175, "seed": 5524734468144614, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [1, 5], [2, 5], [3, 4], [4, 3], [4, 5]], "matrix": null, "matrix_sha256": "603e3e4000b31ab47c0b1a22941bd8a2729940b0ad7bf7b45e8392e8ccb091d3", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "1bc963174054ef3f", "parent": "e4309dd910932c0b", "depth": 2, "root_similarity": 0.9783047437667847, "accepted_children": 3}, {"poem": "新亭得佳士\n年华亦何许\n快得江山清\n乐此不能觉", "lines": ["新亭得佳士", "年华亦何许", "快得江山清", "乐此不能觉"], "decoder_score": -1.4312865257263183, "base_nll": 4.402197360992432, "similarity": 0.9910109043121338, "repeat_ratio": 0.0, "edit_ratio": 0.1875, "selection_score": -3.8578316164016724, "seed": 4562615326693688, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [2, 5]], "matrix": null, "matrix_sha256": "fe5cce2c8f66471553ec9b5d8f6e105a8365925d840b7cf60f2b724a6cd07abf", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "6a9fc518abd822b9", "parent": "e4309dd910932c0b", "depth": 2, "root_similarity": 0.982984721660614, "accepted_children": 3}, {"poem": "新亭得佳士\n年华何所惜\n快得江湖姿\n乐此不能觉", "lines": ["新亭得佳士", "年华何所惜", "快得江湖姿", "乐此不能觉"], "decoder_score": -1.416383934020996, "base_nll": 4.486475467681885, "similarity": 0.9845003485679626, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.963832778930664, "seed": 3314797451366814, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [1, 5], [2, 4], [2, 5], [3, 4], [3, 5]], "matrix": null, "matrix_sha256": "f847e615e8eeac08971afa6631237af85434b030068b646de18096010597d1f9", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "20dcc6091cfdd93a", "parent": "e4309dd910932c0b", "depth": 2, "root_similarity": 0.9705790281295776, "accepted_children": 3}, {"poem": "新亭得佳句\n年华不所似\n快得江山清\n乐此不能寐", "lines": ["新亭得佳句", "年华不所似", "快得江山清", "乐此不能寐"], "decoder_score": -1.3028820037841797, "base_nll": 4.347198009490967, "similarity": 0.9832123517990112, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.808560428619385, "seed": 7742695300513000, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [1, 4], [2, 3], [3, 2], [4, 3], [4, 5]], "matrix": null, "matrix_sha256": "b2fac08d8fa71d36e16e973f23996dba4b8c95d2182e0d9c67d807a59b6234a6", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "69155b7984589c77", "parent": "5aacdf5c294f1124", "depth": 2, "root_similarity": 0.9736839532852173, "accepted_children": 3}, {"poem": "新亭得佳句\n年华何所似\n快得秋江水\n乐此不能息", "lines": ["新亭得佳句", "年华何所似", "快得秋江水", "乐此不能息"], "decoder_score": -1.3525972366333008, "base_nll": 4.277091026306152, "similarity": 0.9796925783157349, "repeat_ratio": 0.0, "edit_ratio": 0.1875, "selection_score": -3.7299765491485593, "seed": 6883649840120839, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [2, 5], [3, 2], [3, 3], [3, 4], [3, 5]], "matrix": null, "matrix_sha256": "12d423045390b265dba0338f4f8fc442fdf71e106b2a946d83643c6f0a1a53a2", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "a5d3b758f9745fdf", "parent": "5aacdf5c294f1124", "depth": 2, "root_similarity": 0.9577820301055908, "accepted_children": 3}, {"poem": "新亭得佳句\n年华何所似\n快得江山清\n乐此不知休", "lines": ["新亭得佳句", "年华何所似", "快得江山清", "乐此不知休"], "decoder_score": -1.2647771835327148, "base_nll": 4.379964351654053, "similarity": 0.9739939570426941, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.8429857635498044, "seed": 2165489110081023, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 5], [3, 2], [3, 3], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "70ef498bfac223295a140617d82a3237a04b656ba388d659c6249185c0900514", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "7d512df8a658a1d0", "parent": "5aacdf5c294f1124", "depth": 2, "root_similarity": 0.9516009092330933, "accepted_children": 3}, {"poem": "新亭得好士\n年华岂所爱\n快得江山清\n乐人不能觉", "lines": ["新亭得好士", "年华岂所爱", "快得江山清", "乐人不能觉"], "decoder_score": -1.6451099395751954, "base_nll": 4.776079177856445, "similarity": 0.9841227531433105, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -4.288047466278076, "seed": 4186239330408434, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [2, 2], [2, 5], [3, 2], [3, 5], [4, 2]], "matrix": null, "matrix_sha256": "a5e2fd272139e91c49e33c105fe23fbe3db08c00d6d9bf190de25b9d88f2bc73", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "d7d3f9b481fd6098", "parent": "4ddcd7fb9bf110e2", "depth": 3, "root_similarity": 0.9379861950874329}, {"poem": "新亭得佳士\n年华岂所爱\n快得江水清\n乐事不能寐", "lines": ["新亭得佳士", "年华岂所爱", "快得江水清", "乐事不能寐"], "decoder_score": -1.3062870025634765, "base_nll": 4.444421291351318, "similarity": 0.97830730676651, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.910218496322632, "seed": 781808351773748, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [2, 5], [3, 2], [3, 4], [3, 5], [4, 5]], "matrix": null, "matrix_sha256": "dae5ccb5b6c8eda96fbf491e6d19c3e0139dde95e01c15138733789b9f38145e", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "36ce751ecadaf1b6", "parent": "4ddcd7fb9bf110e2", "depth": 3, "root_similarity": 0.9445273876190186}, {"poem": "新亭得佳士\n年华岂无所\n快得江山清\n乐事不能觉", "lines": ["新亭得佳士", "年华岂无所", "快得江山清", "乐事不能觉"], "decoder_score": -1.3022228240966798, "base_nll": 4.412903308868408, "similarity": 0.9883859753608704, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.8700279521942136, "seed": 4939884867350684, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [1, 5], [2, 2], [2, 4], [2, 5], [4, 4]], "matrix": null, "matrix_sha256": "f7f3b56c2de8d38d86e123b43d24a164b0c7e019d0a465a4d08e81772a9791cd", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "b56ebf4d3b6ae57e", "parent": "4ddcd7fb9bf110e2", "depth": 3, "root_similarity": 0.9510194063186646}, {"poem": "新亭得佳士\n年华何所爱\n快得湖山清\n乐事那不息", "lines": ["新亭得佳士", "年华何所爱", "快得湖山清", "乐事那不息"], "decoder_score": -1.4551034927368165, "base_nll": 4.505465030670166, "similarity": 0.9856714010238647, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.9876934337615966, "seed": 8907120474469223, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [2, 5], [3, 2], [3, 3], [4, 5]], "matrix": null, "matrix_sha256": "730cb3c3b1c125a173278233a48b18df46ba2c039130ba7d275dd59c321840a5", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "ff95422f5ffa7022", "parent": "37e763665ace0051", "depth": 3, "root_similarity": 0.9414792060852051}, {"poem": "新亭得佳士\n年华何所爱\n快得江山清\n乐事那消息", "lines": ["新亭得佳士", "年华何所爱", "快得江山清", "乐事那消息"], "decoder_score": -1.304201030731201, "base_nll": 4.447203636169434, "similarity": 0.9802302122116089, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.9111496210098267, "seed": 8557527071703498, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [2, 2], [2, 5], [3, 3], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "8c64180819d49934fa6e9cfbe1ac713899fdd9dc26cf43021195c01e08814c84", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "1a89cd2aa2a91324", "parent": "37e763665ace0051", "depth": 3, "root_similarity": 0.9373818635940552}, {"poem": "新亭得佳士\n年华何所爱\n快得湖山清\n乐事那无寐", "lines": ["新亭得佳士", "年华何所爱", "快得湖山清", "乐事那无寐"], "decoder_score": -1.3689023971557617, "base_nll": 4.528567314147949, "similarity": 0.9882699251174927, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.995786733627319, "seed": 243305469201881, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [2, 5], [3, 2], [3, 3], [4, 2], [4, 4]], "matrix": null, "matrix_sha256": "be1fb625078d5b6fcd0bac1a3b6b5c974db912d120d6c1fdaca0465a1f595c06", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "fe5d4b61720d608d", "parent": "37e763665ace0051", "depth": 3, "root_similarity": 0.9490856528282166}, {"poem": "新亭得佳士\n年华不爱所\n快得江湖姿\n乐事不能寐", "lines": ["新亭得佳士", "年华不爱所", "快得江湖姿", "乐事不能寐"], "decoder_score": -1.2930453300476075, "base_nll": 4.676218509674072, "similarity": 0.9866236448287964, "repeat_ratio": 0.0, "edit_ratio": 0.1875, "selection_score": -4.114626393318176, "seed": 8425075535647249, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [1, 5], [2, 3], [2, 4], [2, 5], [3, 5]], "matrix": null, "matrix_sha256": "3075bcde2e4d8360fc065cb6481c048cabdd307ad429022026f1c5b409190b87", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "8bb7a6ec8d8caa4b", "parent": "3ec81952144ca91d", "depth": 3, "root_similarity": 0.9440662264823914}, {"poem": "新亭得佳士\n年华何所爱\n快似江山姿\n乐事不能寐", "lines": ["新亭得佳士", "年华何所爱", "快似江山姿", "乐事不能寐"], "decoder_score": -1.21527042388916, "base_nll": 4.316082000732422, "similarity": 0.9839925169944763, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.763678550720215, "seed": 3910188678456511, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 5], [2, 2], [3, 2], [3, 4], [4, 5]], "matrix": null, "matrix_sha256": "6ab5d5f4bf4f1b88ffda15b9e213b542ef162f29e171941a233cc8178d19e1e5", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "9902a9aeacca54a9", "parent": "3ec81952144ca91d", "depth": 3, "root_similarity": 0.9461894631385803}, {"poem": "新亭得佳士\n年华何所爱\n快得江山美\n乐事不能寐", "lines": ["新亭得佳士", "年华何所爱", "快得江山美", "乐事不能寐"], "decoder_score": -1.156527614593506, "base_nll": 4.3906121253967285, "similarity": 0.9846827387809753, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.828845076560974, "seed": 7061746960798553, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[2, 2], [3, 2], [3, 3], [3, 4], [3, 5], [4, 4]], "matrix": null, "matrix_sha256": "ba9c7ecbfdc618010f7d0c053e3fae6792020921e292cf84649b6934c80b5629", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "fefb872eab42eb05", "parent": "3ec81952144ca91d", "depth": 3, "root_similarity": 0.9415143132209778}, {"poem": "新亭得佳句\n年华何所惜\n快得江山清\n乐此不可听", "lines": ["新亭得佳句", "年华何所惜", "快得江山清", "乐此不可听"], "decoder_score": -1.3975689888000489, "base_nll": 4.15615177154541, "similarity": 0.9771718978881836, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.6365496015548704, "seed": 8517461963494781, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[2, 2], [2, 3], [3, 2], [3, 3], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "a3ee6b8efe01d6f2a207f30a4fbfdbb7c498e5f3a09094de779cd1c3178e1361", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "534eeaa4d91f3230", "parent": "1bc963174054ef3f", "depth": 3, "root_similarity": 0.9499717950820923}, {"poem": "新亭得佳句\n年华何所惜\n快得秋山中\n乐此不能寐", "lines": ["新亭得佳句", "年华何所惜", "快得秋山中", "乐此不能寐"], "decoder_score": -1.407429313659668, "base_nll": 4.1707282066345215, "similarity": 0.9836366176605225, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.6474333095550535, "seed": 7353119855758004, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [1, 4], [2, 5], [3, 3], [3, 5]], "matrix": null, "matrix_sha256": "b380e1dab3ab4d2414a9700fa35d97bed8c9338a11fdea326181e0ca290bccc9", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "341242415b2db372", "parent": "1bc963174054ef3f", "depth": 3, "root_similarity": 0.958701491355896}, {"poem": "新亭得佳句\n年华何所惜\n快得湖山清\n乐此未能寐", "lines": ["新亭得佳句", "年华何所惜", "快得湖山清", "乐此未能寐"], "decoder_score": -1.437753677368164, "base_nll": 4.339447498321533, "similarity": 0.9875543117523193, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.817567100524902, "seed": 504890599745543, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 5], [2, 2], [3, 2], [3, 3], [4, 3]], "matrix": null, "matrix_sha256": "af509316f3875fa69dceacc416a0d10222e0f3c3f3c97759e82b10228cb5cd08", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "1aecfdfd4bdfbfc5", "parent": "1bc963174054ef3f", "depth": 3, "root_similarity": 0.9639464616775513}, {"poem": "新亭得佳句\n年华亦何许\n快得江山清\n乐此不能寐", "lines": ["新亭得佳句", "年华亦何许", "快得江山清", "乐此不能寐"], "decoder_score": -1.5567609786987304, "base_nll": 4.11782169342041, "similarity": 0.9773898124694824, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.6219239902496336, "seed": 7211546742603527, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 5], [2, 2], [2, 3], [3, 2], [4, 3], [4, 5]], "matrix": null, "matrix_sha256": "f031a5bc7c42c3173e81a07bd28fb7fdefe5469efe0d568f59eb7743e2b69fdf", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "99155d2bfa5daaa8", "parent": "6a9fc518abd822b9", "depth": 3, "root_similarity": 0.9790283441543579}, {"poem": "新亭最清士\n年华亦何许\n快得江山清\n乐此不能觉", "lines": ["新亭最清士", "年华亦何许", "快得江山清", "乐此不能觉"], "decoder_score": -1.324056911468506, "base_nll": 4.65627384185791, "similarity": 0.9817668795585632, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -4.121968874931335, "seed": 653678464265136, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [1, 4], [2, 3], [2, 5], [3, 3], [4, 4]], "matrix": null, "matrix_sha256": "5e6349a16a6ea2b34118414dc2b1a7002e34ca3912eea657f5b69221305b271f", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "50e05cf4669e555f", "parent": "6a9fc518abd822b9", "depth": 3, "root_similarity": 0.9666357040405273}, {"poem": "新亭得佳士\n年华亦何许\n快得江山清\n乐此不可寐", "lines": ["新亭得佳士", "年华亦何许", "快得江山清", "乐此不可寐"], "decoder_score": -1.4074063301086426, "base_nll": 4.305790901184082, "similarity": 0.982370138168335, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.7835057401657104, "seed": 1133548793869471, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [2, 4], [2, 5], [3, 2], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "0ed76b2461686185e0a10c4faefc2492da69001fec332525767628692024df9b", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "2649b789ef8c4988", "parent": "6a9fc518abd822b9", "depth": 3, "root_similarity": 0.97687828540802}, {"poem": "新亭得佳士\n年华何所惜\n快得江山姿\n乐事不能觉", "lines": ["新亭得佳士", "年华何所惜", "快得江山姿", "乐事不能觉"], "decoder_score": -1.3648344039916993, "base_nll": 4.4213056564331055, "similarity": 0.9741626977920532, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.8992006587982178, "seed": 72590960073498, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [2, 5], [3, 2], [3, 4], [4, 2]], "matrix": null, "matrix_sha256": "ff70b627c72377c719372a5286aba86b5098d6a8c1878b89a20f67dcabef9bfd", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "90fb060620dcc1ed", "parent": "20dcc6091cfdd93a", "depth": 3, "root_similarity": 0.9537951946258545}, {"poem": "新亭自佳人\n年华何所惜\n快得江湖姿\n乐此不能寐", "lines": ["新亭自佳人", "年华何所惜", "快得江湖姿", "乐此不能寐"], "decoder_score": -1.3345537185668945, "base_nll": 4.268651008605957, "similarity": 0.9672685265541077, "repeat_ratio": 0.0, "edit_ratio": 0.1875, "selection_score": -3.728769245147705, "seed": 5314356701121902, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [1, 4], [1, 5], [3, 2], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "c31e2f64b908d2570fa837769e721fab3e26f827a89924c439d1bf6e6098c760", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "525c2537f1993290", "parent": "20dcc6091cfdd93a", "depth": 3, "root_similarity": 0.9413998126983643}, {"poem": "新亭得佳士\n年华何所惜\n快得江湖姿\n乐意不能寐", "lines": ["新亭得佳士", "年华何所惜", "快得江湖姿", "乐意不能寐"], "decoder_score": -1.3419176101684571, "base_nll": 4.388421535491943, "similarity": 0.9794629812240601, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.8586387920379637, "seed": 285578798355442, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 3], [1, 5], [3, 5], [4, 2], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "1aeafbe4a4c9cabcafb6f848d325d7498eebcb46e26e9c8b31ecd125b431d012", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "ebfdced70ae8a098", "parent": "20dcc6091cfdd93a", "depth": 3, "root_similarity": 0.9563238620758057}, {"poem": "新亭得佳句\n年华不所为\n快得江山清\n乐事不能寐", "lines": ["新亭得佳句", "年华不所为", "快得江山清", "乐事不能寐"], "decoder_score": -1.3622300148010253, "base_nll": 4.441991806030273, "similarity": 0.9672175049781799, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.9250523042678833, "seed": 8965824205812789, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 4], [1, 5], [2, 5], [3, 5], [4, 2]], "matrix": null, "matrix_sha256": "2edd52b73b9bf2bd5f42586b507b3f2187767520166e8e313cf4d76ee4dbc05b", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "ea743a02e1b7bd7f", "parent": "69155b7984589c77", "depth": 3, "root_similarity": 0.936019241809845}, {"poem": "新亭得佳句\n年华不所似\n快得江湖句\n乐此不能寐", "lines": ["新亭得佳句", "年华不所似", "快得江湖句", "乐此不能寐"], "decoder_score": -1.2913341522216797, "base_nll": 4.466717720031738, "similarity": 0.9798810482025146, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.9290130043029787, "seed": 2649749500184981, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [2, 3], [3, 4], [3, 5], [4, 3], [4, 4]], "matrix": null, "matrix_sha256": "e376e05c6a398699cbb0a3c6ba58f9e73ce1fe2479e6b15d65f3272274f9a5ce", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "ac8713f38310a740", "parent": "69155b7984589c77", "depth": 3, "root_similarity": 0.9461109638214111}, {"poem": "新亭得佳句\n年华不所依\n快得江山清\n乐此不能醒", "lines": ["新亭得佳句", "年华不所依", "快得江山清", "乐此不能醒"], "decoder_score": -1.2163705825805664, "base_nll": 4.471413612365723, "similarity": 0.9768461585044861, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.9248922729492186, "seed": 4252767410377010, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [2, 2], [2, 3], [2, 5], [4, 3], [4, 5]], "matrix": null, "matrix_sha256": "c489ac4cbdf0d0148a98c38455bc63b30b20c41fbf74ef84d4a6baa7cbfe1c15", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "ef8f08325eb09f0a", "parent": "69155b7984589c77", "depth": 3, "root_similarity": 0.9526035785675049}, {"poem": "新亭得佳句\n年华何所如\n快得秋江水\n乐此不能惊", "lines": ["新亭得佳句", "年华何所如", "快得秋江水", "乐此不能惊"], "decoder_score": -1.1249357223510743, "base_nll": 4.3550615310668945, "similarity": 0.9780633449554443, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.7938512134552003, "seed": 8467182789675625, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [1, 5], [2, 5], [3, 2], [3, 4], [4, 5]], "matrix": null, "matrix_sha256": "5295421b1eb20455aa399587a96e62acf6bcbdcab5c6f738970b4add101d4c99", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "61bf2d71288cd8e5", "parent": "a5d3b758f9745fdf", "depth": 3, "root_similarity": 0.949809193611145}, {"poem": "新亭得佳句\n年华何所似\n快得秋江水\n乐事不知息", "lines": ["新亭得佳句", "年华何所似", "快得秋江水", "乐事不知息"], "decoder_score": -1.5002371788024902, "base_nll": 4.304599761962891, "similarity": 0.9723824262619019, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.8042293977737427, "seed": 4227622209216694, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [2, 5], [3, 2], [3, 3], [4, 2], [4, 4]], "matrix": null, "matrix_sha256": "304a49e12d1023fd5b8463e94eb45efa99aadc43142ade8b4c7ebeb96f38c5f7", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "39e2afb7498cad41", "parent": "a5d3b758f9745fdf", "depth": 3, "root_similarity": 0.9056317806243896}, {"poem": "新亭得佳句\n年华何所如\n快得秋江水\n乐此不能除", "lines": ["新亭得佳句", "年华何所如", "快得秋江水", "乐此不能除"], "decoder_score": -1.2968499183654785, "base_nll": 4.381831169128418, "similarity": 0.9745683670043945, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.849203963279724, "seed": 2113653878830993, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [2, 3], [2, 5], [3, 4], [3, 5], [4, 5]], "matrix": null, "matrix_sha256": "38b43f37ea63441a184ede4cdd374cf7e7c797f7904e860994599c2d7ebcd6b4", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "93e0e23bed3dfb90", "parent": "a5d3b758f9745fdf", "depth": 3, "root_similarity": 0.9423824548721313}, {"poem": "新亭得佳句\n年纪何所似\n快得江山清\n乐此不知还", "lines": ["新亭得佳句", "年纪何所似", "快得江山清", "乐此不知还"], "decoder_score": -1.3541444778442382, "base_nll": 4.466771125793457, "similarity": 0.9774129390716553, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.9404624462127686, "seed": 8314094913997456, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 2], [1, 3], [1, 5], [2, 2], [3, 5], [4, 5]], "matrix": null, "matrix_sha256": "946025400612726dba1d5bb76ebc5d05f26fdc60db5995990fa9bd33572c3d9b", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "6932207df3666e9a", "parent": "7d512df8a658a1d0", "depth": 3, "root_similarity": 0.9200062155723572}, {"poem": "新亭得佳句\n年华何所似\n快得江山清\n乐此不能知", "lines": ["新亭得佳句", "年华何所似", "快得江山清", "乐此不能知"], "decoder_score": -1.2878485679626466, "base_nll": 4.273247718811035, "similarity": 0.9891461133956909, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.7276081132888796, "seed": 630207281649382, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 4], [2, 5], [3, 2], [4, 2], [4, 4], [4, 5]], "matrix": null, "matrix_sha256": "36789fdc12de76f8f223621a1044126f643a2fbe1470fcf5988a87f41f70acd9", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "df16c6fca7cfcc51", "parent": "7d512df8a658a1d0", "depth": 3, "root_similarity": 0.9608122110366821}, {"poem": "新亭得佳句\n年华何所似\n快得江山清\n乐事不能休", "lines": ["新亭得佳句", "年华何所似", "快得江山清", "乐事不能休"], "decoder_score": -1.504959774017334, "base_nll": 4.277356147766113, "similarity": 0.9573070406913757, "repeat_ratio": 0.0, "edit_ratio": 0.125, "selection_score": -3.7897544813156125, "seed": 5269431710586710, "matrix_shape": [5, 64], "mutation_algorithm": "sparse-latent-v1", "editable_positions": [[1, 5], [2, 2], [2, 4], [3, 3], [4, 2], [4, 4]], "matrix": null, "matrix_sha256": "52d8dba3ddc15b04cb0cf849f2e018a02cd6fb30e09dcbd764232922a6f91f2b", "mutation_config": {"global_strength": 0.12, "line_strength": 0.2, "min_change_ratio": 0.12, "max_change_ratio": 0.6, "beam_size": 8, "editable_fraction": 0.35}, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f", "id": "978841fa6657a6b4", "parent": "7d512df8a658a1d0", "depth": 3, "root_similarity": 0.9433915615081787}], "root_generation": {"poem": "新亭得佳士\n年华何所似\n快得江山清\n乐此不能寐", "lines": ["新亭得佳士", "年华何所似", "快得江山清", "乐此不能寐"], "decoder_score": -1.3760518074035644, "base_nll": 4.3145270347595215, "similarity": 0.0, "repeat_ratio": 0.0, "edit_ratio": null, "selection_score": -4.3145270347595215, "seed": 47, "writing_temperature": 0.9, "fixed": [[1, 1, "新"], [2, 1, "年"], [3, 1, "快"], [4, 1, "乐"]], "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"}}</script>
+<script>
+const $ = id => document.getElementById(id);
+const NS = 'http://www.w3.org/2000/svg';
+const applicationURL = 'http://127.0.0.1:18765/';
+const colors = ['#234b4b', '#47776a', '#739581', '#b09666', '#a5b6a0', '#ac9287'];
+const generationButtons = ['writeButton', 'growButton'];
+const offline = location.protocol === 'file:';
+let nodes = [], nodeIndex = new Map(), selected = null, rootId = null, maxDepth = 0;
+let busy = false, connected = false, growthController = null, renderPending = false;
+let scale = 1, pan = {x: 0, y: 0}, drag = null;
+
+function status(text, error = false) {
+  $('status').textContent = text;
+  $('status').classList.toggle('error', error);
+}
+function tab(name) {
+  document.querySelectorAll('.tab').forEach(button => {
+    const active = button.dataset.tab === name;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-selected', String(active));
+  });
+  for (const panel of ['write', 'grow']) $(panel + 'Panel').hidden = panel !== name;
+}
+document.querySelectorAll('.tab').forEach(button => button.onclick = () => tab(button.dataset.tab));
+
+function integerInput(id, label, minimum = 0) {
+  const value = $(id).value.trim();
+  if (!/^[0-9]+$/.test(value) || BigInt(value) < BigInt(minimum)) {
+    throw Error(`${label}必须为不小于 ${minimum} 的整数。`);
+  }
+  return value;
+}
+function fixedPositions() {
+  return $('fixed').value.trim().split('\n').filter(line => line.trim()).map(line => {
+    const parts = line.split(/[,，]/).map(part => part.trim());
+    if (parts.length !== 3 || !/^[1-9][0-9]*$/.test(parts[0]) || !/^[1-9][0-9]*$/.test(parts[1]) || Array.from(parts[2]).length !== 1) {
+      throw Error('指定字请按「行号，字序，一个字」填写，行号和字序从 1 开始。');
+    }
+    return [Number(parts[0]), Number(parts[1]), parts[2]];
+  });
+}
+function updateControls() {
+  document.body.classList.toggle('is-busy', busy);
+  document.body.setAttribute('aria-busy', String(busy));
+  document.querySelectorAll('button, .panel input, .panel textarea').forEach(element => element.disabled = busy);
+  for (const id of generationButtons) {
+    $(id).disabled = busy || (!offline && !connected);
+    $(id).title = offline ? '打开本地应用后生成' : connected ? '' : '请先启动本地应用，再点击重新连接';
+  }
+  $('stopButton').hidden = !growthController;
+  $('stopButton').disabled = !growthController || growthController.signal.aborted;
+}
+function showConnectionNotice(connecting = false) {
+  $('connectionNotice').hidden = connected;
+  $('openApplication').hidden = !offline;
+  $('reconnectButton').hidden = offline;
+  $('connectionTitle').textContent = offline ? '当前是离线展示页' : connecting ? '正在连接本地应用…' : '尚未连接本地应用';
+  $('connectionText').textContent = offline
+    ? '生成新诗或诗云前，请双击同文件夹中的「启动诗云.command」，再打开可生成版本。'
+    : '请双击同文件夹中的「启动诗云.command」，保留运行窗口，再点击「重新连接」。';
+  if (!connected) $('modeBadge').textContent = offline ? '离线浏览' : '应用未连接';
+}
+function connectionError(error) {
+  connected = false;
+  showConnectionNotice();
+  return Error(error.name === 'AbortError'
+    ? '等待应用响应超时。请确认启动窗口仍在运行，再点击「重新连接」。'
+    : '与本地应用的连接已断开。请重新启动应用，然后点击「重新连接」。');
+}
+async function requestJSON(url, options = {}, timeout = 60000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeout);
+  let response, answer;
+  try {
+    response = await fetch(url, {...options, signal: controller.signal});
+    answer = await response.json();
+  } catch (error) {
+    throw connectionError(error);
+  } finally {
+    clearTimeout(timer);
+  }
+  if (!response.ok) throw Error(answer.error || '生成失败，请检查输入内容。');
+  return answer;
+}
+async function action(message, work) {
+  if (busy) return;
+  busy = true;
+  updateControls();
+  status(message);
+  try {
+    await work();
+  } catch (error) {
+    status(error.message, true);
+  } finally {
+    busy = false;
+    updateControls();
+  }
+}
+async function modelAction(view, message, work) {
+  if (offline) {
+    location.assign(applicationURL + '#' + view);
+    return;
+  }
+  if (!connected) {
+    showConnectionNotice();
+    status('请先启动本地应用，再点击「重新连接」。', true);
+    return;
+  }
+  return action(message, work);
+}
+async function connectApplication() {
+  connected = false;
+  showConnectionNotice(true);
+  await action('正在连接本地应用…', async () => {
+    const info = await requestJSON('/api/status', {}, 5000);
+    if (info.application !== 'shiyun' || typeof info.model_sha256 !== 'string') {
+      throw Error('当前地址没有运行诗云，请双击「启动诗云.command」。');
+    }
+    connected = true;
+    $('connectionNotice').hidden = true;
+    $('modeBadge').textContent = '本机生成';
+    status('根诗已准备好，可以直接生成诗云，也可以切换到「写诗」。');
+  });
+}
+$('reconnectButton').onclick = connectApplication;
+
+function svg(tag, attrs = {}, text = '') {
+  const element = document.createElementNS(NS, tag);
+  for (const [key, value] of Object.entries(attrs)) element.setAttribute(key, value);
+  element.textContent = text;
+  return element;
+}
+function transform() {
+  $('viewport').setAttribute('transform', `translate(${pan.x} ${pan.y}) scale(${scale})`);
+}
+function nodeExcerpt(node) {
+  const lines = node.poem.split('\n'), parent = nodeIndex.get(node.parent);
+  if (!parent) return Array.from(lines[0]).slice(0, 7).join('');
+  const original = parent.poem.split('\n').map(line => Array.from(line));
+  let best = 0, mostChanges = -1;
+  lines.forEach((line, index) => {
+    const changes = Array.from(line).filter((char, column) => char !== original[index]?.[column]).length;
+    if (changes > mostChanges) {best = index; mostChanges = changes;}
+  });
+  return Array.from(lines[best]).slice(0, 7).join('');
+}
+function draw() {
+  const group = $('viewport');
+  group.replaceChildren();
+  const rect = $('graph').getBoundingClientRect(), mobile = rect.width < 450;
+  const cx = rect.width * 0.5, cy = rect.height * (mobile ? 0.5 : 0.44);
+  const visible = nodes.filter(node => node.depth <= Number($('depthFilter').value));
+  const levels = new Map(), positions = new Map([[rootId, {x: cx, y: cy}]]);
+  for (const node of visible) {
+    if (node.depth === 0) continue;
+    if (!levels.has(node.depth)) levels.set(node.depth, []);
+    levels.get(node.depth).push(node);
+  }
+  const radius = Math.min(rect.width * 0.39, rect.height * 0.39);
+  for (const [depth, level] of levels) {
+    const r = radius * depth / Math.max(maxDepth, 1);
+    group.append(svg('circle', {class: 'ring', cx, cy, r}));
+    level.forEach((node, index) => {
+      const angle = 2 * Math.PI * index / level.length - Math.PI / 2 + (depth % 2) * 0.13;
+      positions.set(node.id, {x: cx + r * Math.cos(angle), y: cy + r * Math.sin(angle)});
+    });
+  }
+  const ancestry = new Set();
+  let current = selected;
+  while (current && !ancestry.has(current.id)) {
+    ancestry.add(current.id);
+    current = nodeIndex.get(current.parent);
+  }
+  for (const node of visible) {
+    if (!node.parent || !positions.has(node.parent)) continue;
+    const a = positions.get(node.parent), b = positions.get(node.id);
+    group.append(svg('path', {
+      d: `M${a.x},${a.y} Q${(a.x + b.x)/2},${(a.y + b.y)/2 - 12} ${b.x},${b.y}`,
+      class: 'edge' + (ancestry.has(node.id) ? ' path' : '')
+    }));
+  }
+  for (const node of visible) {
+    const p = positions.get(node.id) || {x: cx, y: cy};
+    const g = svg('g', {class: 'node' + (selected?.id === node.id ? ' selected' : ''),
+      transform: `translate(${p.x} ${p.y})`, tabindex: 0, role: 'button',
+      'aria-label': node.poem.replaceAll('\n', '，')});
+    g.append(svg('circle', {r: node.depth === 0 ? 12 : 7, fill: colors[Math.min(node.depth, colors.length - 1)]}));
+    if (visible.length <= 150 || selected?.id === node.id) {
+      g.append(svg('text', {x: 0, y: -17, 'text-anchor': 'middle'}, nodeExcerpt(node)));
+    }
+    g.append(svg('title', {}, node.poem));
+    g.onclick = event => {event.stopPropagation(); choose(node);};
+    g.onkeydown = event => {if (event.key === 'Enter') choose(node);};
+    group.append(g);
+  }
+  $('empty').hidden = nodes.length > 0;
+  $('nodeCount').textContent = nodes.length;
+  $('maxDepth').textContent = maxDepth;
+  transform();
+}
+function scheduleDraw() {
+  if (renderPending) return;
+  renderPending = true;
+  requestAnimationFrame(() => {renderPending = false; draw();});
+}
+function updateDepthFilter(reset = false) {
+  const filter = $('depthFilter'), showAll = reset || filter.value === filter.max;
+  filter.max = String(maxDepth);
+  if (showAll) filter.value = String(maxDepth);
+}
+function choose(node) {
+  selected = node;
+  $('poemCard').hidden = !node;
+  if (node) {
+    $('poemNumber').textContent = node.depth === 0 ? '根诗 · ROOT' : `第 ${node.depth} 代 · ${nodes.indexOf(node) + 1}`;
+    $('poemText').textContent = node.poem;
+    $('nodeMeta').textContent = node.seed === null || node.seed === undefined ? '诗云的起点' : `种子 ${node.seed}`;
+  }
+  scheduleDraw();
+}
+function load(cloud, reset = true) {
+  const selection = selected?.id;
+  nodes = cloud.nodes || [];
+  nodeIndex = new Map(nodes.map(node => [node.id, node]));
+  rootId = cloud.root || nodes[0]?.id;
+  maxDepth = nodes.reduce((maximum, node) => Math.max(maximum, node.depth), 0);
+  updateDepthFilter(reset);
+  if (reset) {
+    scale = 1;
+    pan = {x: 0, y: 0};
+    if (nodes.length) $('rootPoem').value = nodes[0].poem;
+  }
+  choose((reset ? null : nodeIndex.get(selection)) || nodes[0] || null);
+}
+function receiveNode(node) {
+  if (node.parent === null) {
+    load({root: node.id, nodes: [node]});
+    return;
+  }
+  if (nodeIndex.has(node.id)) return;
+  nodes.push(node);
+  nodeIndex.set(node.id, node);
+  maxDepth = Math.max(maxDepth, node.depth);
+  updateDepthFilter();
+  scheduleDraw();
+  status(`正在生成第 ${node.depth} 代，已有 ${nodes.length} 首诗…`);
+}
+
+$('writeButton').onclick = () => modelAction('write', '正在逐字写诗…', async () => {
+  const answer = await requestJSON('/api/generate', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({rows: integerInput('rows', '行数', 1), width: integerInput('width', '每行字数', 1), fixed: fixedPositions()})
+  });
+  load({root: answer.id, nodes: [{...answer, parent: null, depth: 0}]});
+  status('新诗已写好，并填入根诗。切换到「生成诗云」即可继续。');
+});
+$('useAsRoot').onclick = () => {
+  if (!selected) return;
+  $('rootPoem').value = selected.poem;
+  tab('grow');
+  status('已设为根诗，点击「生成诗云」开始。');
+};
+
+async function grow(data) {
+  const controller = new AbortController();
+  growthController = controller;
+  updateControls();
+  let reader, complete = false;
+  try {
+    const response = await fetch('/api/grow', {
+      method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/x-ndjson'},
+      body: JSON.stringify(data), signal: controller.signal
+    });
+    if (!response.ok) {
+      const answer = await response.json();
+      throw Error(answer.error || '生成失败，请检查输入内容。');
+    }
+    reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let pending = '';
+    function receive(line) {
+      if (!line.trim()) return;
+      const event = JSON.parse(line);
+      if (event.type === 'node') receiveNode(event.node);
+      if (event.type === 'progress') {
+        status(`正在生成第 ${event.depth} 代，已有 ${nodes.length} 首诗，已尝试 ${event.attempts} 次…`);
+      }
+      if (event.type === 'error') throw Error(event.error);
+      if (event.type === 'complete') {
+        complete = true;
+        load(event.cloud, false);
+        status(`诗云已生成：${nodes.length} 首诗，${maxDepth} 代。重复或未通过筛选的候选未加入。`);
+      }
+    }
+    while (true) {
+      const {value, done} = await reader.read();
+      pending += decoder.decode(value, {stream: !done});
+      let boundary;
+      while ((boundary = pending.indexOf('\n')) !== -1) {
+        receive(pending.slice(0, boundary));
+        pending = pending.slice(boundary + 1);
+      }
+      if (done) break;
+    }
+    if (pending.trim()) receive(pending);
+    if (!complete) throw connectionError(Error('incomplete stream'));
+  } catch (error) {
+    if (controller.signal.aborted) {
+      status(`已停止生成，保留当前 ${nodes.length} 首诗。`);
+    } else if (error instanceof TypeError) {
+      throw connectionError(error);
+    } else {
+      throw error;
+    }
+  } finally {
+    if (reader) await reader.cancel().catch(() => {});
+    growthController = null;
+    scheduleDraw();
+    updateControls();
+  }
+}
+$('growButton').onclick = () => modelAction('grow', '正在生成诗云…', async () => {
+  const poem = $('rootPoem').value.trim();
+  if (!poem) throw Error('请先输入根诗。');
+  await grow({poem, branching: integerInput('branches', '分支数', 1),
+    depth: integerInput('generations', '代数'), seed: integerInput('growSeed', '种子')});
+});
+$('stopButton').onclick = () => {growthController?.abort(); updateControls();};
+$('depthFilter').oninput = scheduleDraw;
+$('resetView').onclick = () => {scale = 1; pan = {x: 0, y: 0}; transform();};
+$('graph').addEventListener('wheel', event => {
+  event.preventDefault();
+  scale = Math.max(0.4, Math.min(3, scale * Math.exp(-event.deltaY * 0.001)));
+  transform();
+}, {passive: false});
+$('graph').addEventListener('pointerdown', event => {
+  if (event.target.closest('.node')) return;
+  drag = {x: event.clientX - pan.x, y: event.clientY - pan.y};
+  $('graph').setPointerCapture(event.pointerId);
+});
+$('graph').addEventListener('pointermove', event => {
+  if (drag) {pan = {x: event.clientX - drag.x, y: event.clientY - drag.y}; transform();}
+});
+$('graph').addEventListener('pointerup', () => drag = null);
+$('graph').addEventListener('pointercancel', () => drag = null);
+window.addEventListener('resize', scheduleDraw);
+
+async function initialize() {
+  const text = $('embeddedCloud').textContent.trim();
+  if (text.startsWith('{')) {
+    const cloud = JSON.parse(text);
+    load(cloud);
+    if (cloud.config) {
+      $('branches').value = cloud.config.branching ?? 3;
+      $('generations').value = cloud.config.depth ?? 3;
+      $('growSeed').value = cloud.config.seed ?? 20261128;
+    }
+  } else {
+    load({root: 'root', nodes: [{id: 'root', parent: null, depth: 0, poem: $('rootPoem').value, seed: null}]});
+  }
+  const requested = location.hash.slice(1);
+  tab(['write', 'grow'].includes(requested) ? requested : 'grow');
+  if (offline) {
+    $('writeButton').textContent = '打开应用写诗';
+    $('growButton').textContent = '打开应用生成诗云';
+    showConnectionNotice();
+    updateControls();
+    status('已展示默认诗云。生成新诗或诗云，请打开本地应用。');
+  } else {
+    await connectApplication();
+  }
+}
+initialize().catch(error => {showConnectionNotice(); status(error.message, true); updateControls();});
+</script></body></html>

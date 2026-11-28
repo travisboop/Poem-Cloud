@@ -1,0 +1,968 @@
+{
+  "purpose": "display_and_sampling_selection_before_test",
+  "candidates": [
+    {
+      "poem": "新年不肯住\n年少见春风\n快作天涯意\n乐无万里心",
+      "lines": [
+        "新年不肯住",
+        "年少见春风",
+        "快作天涯意",
+        "乐无万里心"
+      ],
+      "decoder_score": -2.035572814941406,
+      "base_nll": 3.9204165935516357,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.9204165935516357,
+      "seed": 17,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新晴得春色\n年来未可期\n快哉无奈此\n乐事复何如",
+      "lines": [
+        "新晴得春色",
+        "年来未可期",
+        "快哉无奈此",
+        "乐事复何如"
+      ],
+      "decoder_score": -1.8474899291992188,
+      "base_nll": 3.5774245262145996,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.5774245262145996,
+      "seed": 23,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新岁留人事\n年华日夜深\n快哉何所愿\n乐事向谁家",
+      "lines": [
+        "新岁留人事",
+        "年华日夜深",
+        "快哉何所愿",
+        "乐事向谁家"
+      ],
+      "decoder_score": -2.0130899429321287,
+      "base_nll": 4.066932678222656,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.066932678222656,
+      "seed": 47,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新岁三年老\n年丰二十年\n快哉公事业\n乐事不胜情",
+      "lines": [
+        "新岁三年老",
+        "年丰二十年",
+        "快哉公事业",
+        "乐事不胜情"
+      ],
+      "decoder_score": -2.025943374633789,
+      "base_nll": 3.536759614944458,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.536759614944458,
+      "seed": 59,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新岁何时节\n年年岁月多\n快哉天上客\n乐事亦何如",
+      "lines": [
+        "新岁何时节",
+        "年年岁月多",
+        "快哉天上客",
+        "乐事亦何如"
+      ],
+      "decoder_score": -1.8719518661499024,
+      "base_nll": 3.4000682830810547,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.4000682830810547,
+      "seed": 100,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新丰百年事\n年少百年期\n快哉一樽酒\n乐此安得闲",
+      "lines": [
+        "新丰百年事",
+        "年少百年期",
+        "快哉一樽酒",
+        "乐此安得闲"
+      ],
+      "decoder_score": -2.107253074645996,
+      "base_nll": 3.9025635719299316,
+      "similarity": 0.0,
+      "repeat_ratio": 0.052631578947368474,
+      "edit_ratio": null,
+      "selection_score": -3.9815109403509843,
+      "seed": 101,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新月三年小\n年年五日春\n快心无限意\n乐事不相关",
+      "lines": [
+        "新月三年小",
+        "年年五日春",
+        "快心无限意",
+        "乐事不相关"
+      ],
+      "decoder_score": -1.8120832443237305,
+      "base_nll": 3.620906114578247,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.620906114578247,
+      "seed": 102,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新春今日日\n年少在何时\n快意如何事\n乐风未肯来",
+      "lines": [
+        "新春今日日",
+        "年少在何时",
+        "快意如何事",
+        "乐风未肯来"
+      ],
+      "decoder_score": -2.2031761169433595,
+      "base_nll": 3.738582134246826,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.738582134246826,
+      "seed": 103,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新秋今日日\n年已又经旬\n快似南山客\n乐天何处归",
+      "lines": [
+        "新秋今日日",
+        "年已又经旬",
+        "快似南山客",
+        "乐天何处归"
+      ],
+      "decoder_score": -2.3256078720092774,
+      "base_nll": 3.9209303855895996,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.9209303855895996,
+      "seed": 104,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新年又三节\n年少亦不禁\n快哉千里事\n乐此为谁家",
+      "lines": [
+        "新年又三节",
+        "年少亦不禁",
+        "快哉千里事",
+        "乐此为谁家"
+      ],
+      "decoder_score": -2.1016769409179688,
+      "base_nll": 4.070383071899414,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.070383071899414,
+      "seed": 105,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新月先生日\n年年见酒巵\n快哉今岁老\n乐事是何人",
+      "lines": [
+        "新月先生日",
+        "年年见酒巵",
+        "快哉今岁老",
+        "乐事是何人"
+      ],
+      "decoder_score": -1.9708106994628907,
+      "base_nll": 3.8822784423828125,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.8822784423828125,
+      "seed": 106,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新凉不为暑\n年来不及时\n快将秋月到\n乐事不相干",
+      "lines": [
+        "新凉不为暑",
+        "年来不及时",
+        "快将秋月到",
+        "乐事不相干"
+      ],
+      "decoder_score": -2.078116226196289,
+      "base_nll": 4.187204360961914,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.187204360961914,
+      "seed": 107,
+      "writing_temperature": 0.65,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新岁三辰美\n年年百世中\n快风应不在\n乐入百花开",
+      "lines": [
+        "新岁三辰美",
+        "年年百世中",
+        "快风应不在",
+        "乐入百花开"
+      ],
+      "decoder_score": -1.1255900382995605,
+      "base_nll": 4.424867630004883,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.424867630004883,
+      "seed": 17,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新晴得寒雨\n年岁有来迟\n快睡不可唤\n乐胥无限声",
+      "lines": [
+        "新晴得寒雨",
+        "年岁有来迟",
+        "快睡不可唤",
+        "乐胥无限声"
+      ],
+      "decoder_score": -1.1616650581359864,
+      "base_nll": 4.689662456512451,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.689662456512451,
+      "seed": 23,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新亭得佳士\n年华何所似\n快得江山清\n乐此不能寐",
+      "lines": [
+        "新亭得佳士",
+        "年华何所似",
+        "快得江山清",
+        "乐此不能寐"
+      ],
+      "decoder_score": -1.3760518074035644,
+      "base_nll": 4.3145270347595215,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.3145270347595215,
+      "seed": 47,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新亭明日月\n年事欲沾襟\n快似人间梦\n乐从三十年",
+      "lines": [
+        "新亭明日月",
+        "年事欲沾襟",
+        "快似人间梦",
+        "乐从三十年"
+      ],
+      "decoder_score": -1.2749279022216797,
+      "base_nll": 4.0483551025390625,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.0483551025390625,
+      "seed": 59,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新妇垂杨柳\n年华已掩关\n快哉天上客\n乐事不须论",
+      "lines": [
+        "新妇垂杨柳",
+        "年华已掩关",
+        "快哉天上客",
+        "乐事不须论"
+      ],
+      "decoder_score": -1.2896804809570312,
+      "base_nll": 3.7833175659179688,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.7833175659179688,
+      "seed": 100,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新凉开晓日\n年华复三旬\n快哉王家德\n乐在人间稀",
+      "lines": [
+        "新凉开晓日",
+        "年华复三旬",
+        "快哉王家德",
+        "乐在人间稀"
+      ],
+      "decoder_score": -1.01431884765625,
+      "base_nll": 4.667651653289795,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.667651653289795,
+      "seed": 101,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新雨有余寒\n年时得佳期\n快意如何地\n乐行何所当",
+      "lines": [
+        "新雨有余寒",
+        "年时得佳期",
+        "快意如何地",
+        "乐行何所当"
+      ],
+      "decoder_score": -1.4641769409179688,
+      "base_nll": 4.3905205726623535,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.3905205726623535,
+      "seed": 102,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新寒未肯去\n年日复成霖\n快意犹可赏\n乐身犹在哉",
+      "lines": [
+        "新寒未肯去",
+        "年日复成霖",
+        "快意犹可赏",
+        "乐身犹在哉"
+      ],
+      "decoder_score": -1.1567867279052735,
+      "base_nll": 4.57064962387085,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.57064962387085,
+      "seed": 103,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新秋今岁老\n年岁已成悲\n快意多如此\n乐天终不知",
+      "lines": [
+        "新秋今岁老",
+        "年岁已成悲",
+        "快意多如此",
+        "乐天终不知"
+      ],
+      "decoder_score": -1.3289840698242188,
+      "base_nll": 4.1193952560424805,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.1193952560424805,
+      "seed": 104,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新月明霜叶\n年风亦自宜\n快哉千里信\n乐乐为君恩",
+      "lines": [
+        "新月明霜叶",
+        "年风亦自宜",
+        "快哉千里信",
+        "乐乐为君恩"
+      ],
+      "decoder_score": -0.9062528610229492,
+      "base_nll": 4.368825435638428,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.368825435638428,
+      "seed": 105,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新月先生日\n年年见酒巵\n快哉今不死\n乐处是何人",
+      "lines": [
+        "新月先生日",
+        "年年见酒巵",
+        "快哉今不死",
+        "乐处是何人"
+      ],
+      "decoder_score": -1.0707170486450195,
+      "base_nll": 3.9399971961975098,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.9399971961975098,
+      "seed": 106,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    },
+    {
+      "poem": "新凉未得地\n年岁一多春\n快意何劳醉\n乐期不可期",
+      "lines": [
+        "新凉未得地",
+        "年岁一多春",
+        "快意何劳醉",
+        "乐期不可期"
+      ],
+      "decoder_score": -1.513661003112793,
+      "base_nll": 4.6189045906066895,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.6189045906066895,
+      "seed": 107,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "bf4b3e8a299ef58ee0de5593cff66fe297bd82b353eb794a2cc98e207058776f"
+    }
+  ],
+  "selected_temperature": 0.9,
+  "selected_seed": 47,
+  "selection_reason": "在保留全部候选的前提下，按套句重复和句意连贯性选择展示设置；不是人工盲评，未改写诗文。"
+}

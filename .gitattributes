@@ -1,0 +1,2 @@
+# Keep file hashes consistent across macOS, Linux, and Windows checkouts.
+* text=auto eol=lf

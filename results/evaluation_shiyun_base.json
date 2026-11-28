@@ -1,0 +1,418 @@
+{
+  "checkpoint": "models/shiyun_base.pt",
+  "sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+  "split": "test",
+  "mutation_config": {
+    "global_strength": 0.12,
+    "line_strength": 0.2,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8,
+    "editable_fraction": 0.35
+  },
+  "started_at_unix": 1795818590.700927,
+  "evaluation_types": {
+    "language": "real_gt",
+    "constraints": "deterministic_contract",
+    "similarity": "self_supervised_proxy",
+    "poetic_quality": "not_human_rated"
+  },
+  "language": {
+    "nll": 5.3814587709062405,
+    "accuracy": 0.12356617264840764,
+    "characters": 519414,
+    "ppl": 217.33909223173114
+  },
+  "constraint_cases": [
+    {
+      "poem": "新柳一条枝\n花开春正繁\n无端长乐事\n时与白头月",
+      "lines": [
+        "新柳一条枝",
+        "花开春正繁",
+        "无端长乐事",
+        "时与白头月"
+      ],
+      "decoder_score": -1.0101472854614257,
+      "base_nll": 3.9116828441619873,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.9116828441619873,
+      "seed": 20261128,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新秋秋水涨千村\n一一春风两鬓秋\n此意莫怜多少恨\n长随蝴蝶入新月",
+      "lines": [
+        "新秋秋水涨千村",
+        "一一春风两鬓秋",
+        "此意莫怜多少恨",
+        "长随蝴蝶入新月"
+      ],
+      "decoder_score": -0.6410251344953265,
+      "base_nll": 3.9123661518096924,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.9123661518096924,
+      "seed": 20261129,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          7,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新种花香老\n花红春满川\n春来不禁雨\n春晚草萋萋\n寂寂无人起\n青山入杳冥\n风传闻磬响\n闻得雨声月",
+      "lines": [
+        "新种花香老",
+        "花红春满川",
+        "春来不禁雨",
+        "春晚草萋萋",
+        "寂寂无人起",
+        "青山入杳冥",
+        "风传闻磬响",
+        "闻得雨声月"
+      ],
+      "decoder_score": -0.28864264488220215,
+      "base_nll": 3.689781904220581,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.689781904220581,
+      "seed": 20261130,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          8,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新亭秋色入楼\n西望春风初起\n人心柳花和月",
+      "lines": [
+        "新亭秋色入楼",
+        "西望春风初起",
+        "人心柳花和月"
+      ],
+      "decoder_score": -0.3459729618496365,
+      "base_nll": 3.823486328125,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.823486328125,
+      "seed": 20261131,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          6,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新晴风雨作平塘静\n看梅春风吹不见月",
+      "lines": [
+        "新晴风雨作平塘静",
+        "看梅春风吹不见月"
+      ],
+      "decoder_score": -0.5577640533447266,
+      "base_nll": 3.8886778354644775,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.8886778354644775,
+      "seed": 20261132,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          8,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新蝉已\n如何春意早\n日暮看月",
+      "lines": [
+        "新蝉已",
+        "如何春意早",
+        "日暮看月"
+      ],
+      "decoder_score": -1.4012314478556316,
+      "base_nll": 4.0500030517578125,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.0500030517578125,
+      "seed": 20261133,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          4,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd",
+      "shape_correct": true,
+      "fixed_correct": true
+    }
+  ],
+  "acrostics": [
+    {
+      "poem": "新安多好客\n年少见春风\n快喜先生老\n乐无百岁期",
+      "lines": [
+        "新安多好客",
+        "年少见春风",
+        "快喜先生老",
+        "乐无百岁期"
+      ],
+      "decoder_score": -0.8846485137939453,
+      "base_nll": 4.2870564460754395,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.2870564460754395,
+      "seed": 17,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd"
+    },
+    {
+      "poem": "新晴天日暖\n年岁早先晴\n快看千杯酒\n乐哉西去春",
+      "lines": [
+        "新晴天日暖",
+        "年岁早先晴",
+        "快看千杯酒",
+        "乐哉西去春"
+      ],
+      "decoder_score": -1.2328155517578125,
+      "base_nll": 4.619373321533203,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.619373321533203,
+      "seed": 23,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd"
+    },
+    {
+      "poem": "新月连春暮\n年光正是春\n快歌犹不浅\n乐计不须多",
+      "lines": [
+        "新月连春暮",
+        "年光正是春",
+        "快歌犹不浅",
+        "乐计不须多"
+      ],
+      "decoder_score": -1.408721923828125,
+      "base_nll": 4.340483665466309,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.340483665466309,
+      "seed": 47,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd"
+    },
+    {
+      "poem": "新春无数日\n年岁一枝春\n快意随君意\n乐无三十年",
+      "lines": [
+        "新春无数日",
+        "年岁一枝春",
+        "快意随君意",
+        "乐无三十年"
+      ],
+      "decoder_score": -1.5312092781066895,
+      "base_nll": 3.926504135131836,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.926504135131836,
+      "seed": 59,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "2e7ea52f5ff2be9ea49de835c561c6001ba46446a9677598a35f8652572551dd"
+    }
+  ],
+  "finished_at_unix": 1795818592.657991,
+  "constraints": {
+    "cases": 6,
+    "shape_pass": 6,
+    "fixed_pass": 6
+  }
+}

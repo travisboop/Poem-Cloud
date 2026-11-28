@@ -1,0 +1,401 @@
+{
+  "checkpoint": "models/lstm.pt",
+  "sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+  "split": "valid",
+  "mutation_config": {
+    "global_strength": 0.12,
+    "line_strength": 0.35,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8
+  },
+  "started_at_unix": 1795814774.057972,
+  "evaluation_types": {
+    "language": "real_gt",
+    "constraints": "deterministic_contract",
+    "similarity": "self_supervised_proxy",
+    "poetic_quality": "not_human_rated"
+  },
+  "constraint_cases": [
+    {
+      "poem": "新诗一笑不\n能忘春事如\n今又几年一\n夜月明三月",
+      "lines": [
+        "新诗一笑不",
+        "能忘春事如",
+        "今又几年一",
+        "夜月明三月"
+      ],
+      "decoder_score": -2.4034610748291017,
+      "base_nll": 2.9570865631103516,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -2.9570865631103516,
+      "seed": 20261128,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新春无一事不是\n一番春不是春风\n里花开不见花不\n知何处去应是月",
+      "lines": [
+        "新春无一事不是",
+        "一番春不是春风",
+        "里花开不见花不",
+        "知何处去应是月"
+      ],
+      "decoder_score": -2.142988477434431,
+      "base_nll": 2.6107380390167236,
+      "similarity": 0.0,
+      "repeat_ratio": 0.03703703703703709,
+      "edit_ratio": null,
+      "selection_score": -2.6662935945722794,
+      "seed": 20261129,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          7,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新年三十六\n十五春风吹\n酒一杯酒不\n知何处是春\n风不知春色\n无人见不是\n东风一点红\n自是相逢月",
+      "lines": [
+        "新年三十六",
+        "十五春风吹",
+        "酒一杯酒不",
+        "知何处是春",
+        "风不知春色",
+        "无人见不是",
+        "东风一点红",
+        "自是相逢月"
+      ],
+      "decoder_score": -2.1317459106445313,
+      "base_nll": 2.579232692718506,
+      "similarity": 0.0,
+      "repeat_ratio": 0.05128205128205132,
+      "edit_ratio": null,
+      "selection_score": -2.656155769641583,
+      "seed": 20261130,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          8,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新诗不可见诗\n句不春春欲问\n人间事多情月",
+      "lines": [
+        "新诗不可见诗",
+        "句不春春欲问",
+        "人间事多情月"
+      ],
+      "decoder_score": -2.9374944898817272,
+      "base_nll": 3.5649287700653076,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.5649287700653076,
+      "seed": 20261131,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          6,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新年不改旧交游今\n日重春又一年江月",
+      "lines": [
+        "新年不改旧交游今",
+        "日重春又一年江月"
+      ],
+      "decoder_score": -2.698061466217041,
+      "base_nll": 3.302093505859375,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.302093505859375,
+      "seed": 20261132,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          8,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新年一\n日又春风一\n夜吹箫月",
+      "lines": [
+        "新年一",
+        "日又春风一",
+        "夜吹箫月"
+      ],
+      "decoder_score": -2.8870363235473633,
+      "base_nll": 3.348869562149048,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.348869562149048,
+      "seed": 20261133,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          4,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95",
+      "shape_correct": true,
+      "fixed_correct": true
+    }
+  ],
+  "acrostics": [
+    {
+      "poem": "新岁三年事\n年年见草堂\n快风吹白雪\n乐事有谁知",
+      "lines": [
+        "新岁三年事",
+        "年年见草堂",
+        "快风吹白雪",
+        "乐事有谁知"
+      ],
+      "decoder_score": -2.916289520263672,
+      "base_nll": 3.6801300048828125,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.6801300048828125,
+      "seed": 17,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95"
+    },
+    {
+      "poem": "新诗不可见\n年少不相亲\n快意归何处\n乐天无一声",
+      "lines": [
+        "新诗不可见",
+        "年少不相亲",
+        "快意归何处",
+        "乐天无一声"
+      ],
+      "decoder_score": -3.2878360748291016,
+      "base_nll": 3.520108461380005,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.520108461380005,
+      "seed": 23,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95"
+    },
+    {
+      "poem": "新岁无多事\n年年日已迟\n快晴无限好\n乐事不知春",
+      "lines": [
+        "新岁无多事",
+        "年年日已迟",
+        "快晴无限好",
+        "乐事不知春"
+      ],
+      "decoder_score": -2.830246162414551,
+      "base_nll": 3.3646559715270996,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.3646559715270996,
+      "seed": 47,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95"
+    },
+    {
+      "poem": "新岁无多少\n年年事事多\n快游无限乐\n乐事亦何如",
+      "lines": [
+        "新岁无多少",
+        "年年事事多",
+        "快游无限乐",
+        "乐事亦何如"
+      ],
+      "decoder_score": -2.841307258605957,
+      "base_nll": 3.293856382369995,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.293856382369995,
+      "seed": 59,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "a9f3be6a243dd87fb51149000e222960b4f7fd8b27d492fc1e8bf74c76610b95"
+    }
+  ],
+  "finished_at_unix": 1795814774.972161,
+  "constraints": {
+    "cases": 6,
+    "shape_pass": 6,
+    "fixed_pass": 6
+  }
+}

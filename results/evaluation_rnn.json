@@ -1,0 +1,418 @@
+{
+  "checkpoint": "models/rnn.pt",
+  "sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+  "split": "test",
+  "mutation_config": {
+    "global_strength": 0.12,
+    "line_strength": 0.2,
+    "min_change_ratio": 0.12,
+    "max_change_ratio": 0.6,
+    "beam_size": 8,
+    "editable_fraction": 0.35
+  },
+  "started_at_unix": 1795818583.4776468,
+  "evaluation_types": {
+    "language": "real_gt",
+    "constraints": "deterministic_contract",
+    "similarity": "self_supervised_proxy",
+    "poetic_quality": "not_human_rated"
+  },
+  "language": {
+    "nll": 5.872417577094528,
+    "accuracy": 0.09717874373813566,
+    "characters": 519414,
+    "ppl": 355.10644055876855
+  },
+  "constraint_cases": [
+    {
+      "poem": "新诗一气欲\n千年春雨如\n今一再重今\n夜春风吹月",
+      "lines": [
+        "新诗一气欲",
+        "千年春雨如",
+        "今一再重今",
+        "夜春风吹月"
+      ],
+      "decoder_score": -0.9322598457336426,
+      "base_nll": 4.029810428619385,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.029810428619385,
+      "seed": 20261128,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新学诗家似世孙\n不妨春事晚清狂\n不知白屋寻巢宿\n梦里一窗春色月",
+      "lines": [
+        "新学诗家似世孙",
+        "不妨春事晚清狂",
+        "不知白屋寻巢宿",
+        "梦里一窗春色月"
+      ],
+      "decoder_score": -0.5324353490556989,
+      "base_nll": 4.435190200805664,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.435190200805664,
+      "seed": 20261129,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          4,
+          7,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新阡南山路\n风月春风余\n酒酣酣夜半\n天寒不见飞\n一夜相思宿\n雨来雨滴清\n江晚欲随梦\n里惊风吹月",
+      "lines": [
+        "新阡南山路",
+        "风月春风余",
+        "酒酣酣夜半",
+        "天寒不见飞",
+        "一夜相思宿",
+        "雨来雨滴清",
+        "江晚欲随梦",
+        "里惊风吹月"
+      ],
+      "decoder_score": -0.11261799335479736,
+      "base_nll": 3.995487928390503,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -3.995487928390503,
+      "seed": 20261130,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          8,
+          5,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新曲江南晚岁\n游江春春日在\n人中花开一月",
+      "lines": [
+        "新曲江南晚岁",
+        "游江春春日在",
+        "人中花开一月"
+      ],
+      "decoder_score": -0.6404465569390191,
+      "base_nll": 4.111515045166016,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.111515045166016,
+      "seed": 20261131,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          6,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新筑风雨过九年不\n知无春色无数度月",
+      "lines": [
+        "新筑风雨过九年不",
+        "知无春色无数度月"
+      ],
+      "decoder_score": -1.3560590744018555,
+      "base_nll": 4.389965057373047,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.389965057373047,
+      "seed": 20261132,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          8,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+      "shape_correct": true,
+      "fixed_correct": true
+    },
+    {
+      "poem": "新年长\n别过春江路\n转清风月",
+      "lines": [
+        "新年长",
+        "别过春江路",
+        "转清风月"
+      ],
+      "decoder_score": -1.6046037673950195,
+      "base_nll": 4.310452461242676,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.310452461242676,
+      "seed": 20261133,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          3,
+          4,
+          "月"
+        ],
+        [
+          2,
+          3,
+          "春"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492",
+      "shape_correct": true,
+      "fixed_correct": true
+    }
+  ],
+  "acrostics": [
+    {
+      "poem": "新年风起去\n年少见春风\n快马嵬风起\n乐人谁知山",
+      "lines": [
+        "新年风起去",
+        "年少见春风",
+        "快马嵬风起",
+        "乐人谁知山"
+      ],
+      "decoder_score": -1.0854457855224608,
+      "base_nll": 4.490342617034912,
+      "similarity": 0.0,
+      "repeat_ratio": 0.052631578947368474,
+      "edit_ratio": null,
+      "selection_score": -4.569289985455965,
+      "seed": 17,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+    },
+    {
+      "poem": "新晴今日过\n年客不识人\n快鸟飞尘出\n乐缘可怜身",
+      "lines": [
+        "新晴今日过",
+        "年客不识人",
+        "快鸟飞尘出",
+        "乐缘可怜身"
+      ],
+      "decoder_score": -1.6745134353637696,
+      "base_nll": 4.813684940338135,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.813684940338135,
+      "seed": 23,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+    },
+    {
+      "poem": "新霁千峰一\n年华日已曛\n快方归尽好\n乐事向人间",
+      "lines": [
+        "新霁千峰一",
+        "年华日已曛",
+        "快方归尽好",
+        "乐事向人间"
+      ],
+      "decoder_score": -1.5871488571166992,
+      "base_nll": 4.551795482635498,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.551795482635498,
+      "seed": 47,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+    },
+    {
+      "poem": "新岁寒江落\n年前一曲流\n快似僧山无\n乐境不知人",
+      "lines": [
+        "新岁寒江落",
+        "年前一曲流",
+        "快似僧山无",
+        "乐境不知人"
+      ],
+      "decoder_score": -1.5498659133911132,
+      "base_nll": 4.5950398445129395,
+      "similarity": 0.0,
+      "repeat_ratio": 0.0,
+      "edit_ratio": null,
+      "selection_score": -4.5950398445129395,
+      "seed": 59,
+      "writing_temperature": 0.9,
+      "fixed": [
+        [
+          1,
+          1,
+          "新"
+        ],
+        [
+          2,
+          1,
+          "年"
+        ],
+        [
+          3,
+          1,
+          "快"
+        ],
+        [
+          4,
+          1,
+          "乐"
+        ]
+      ],
+      "model_sha256": "5608c0c97bdb5dac9eeb830f28a35fd031c8ff6628b039eba964ff3605fc6492"
+    }
+  ],
+  "finished_at_unix": 1795818584.6162338,
+  "constraints": {
+    "cases": 6,
+    "shape_pass": 6,
+    "fixed_pass": 6
+  }
+}

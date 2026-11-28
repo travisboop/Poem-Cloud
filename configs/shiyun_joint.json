@@ -1,0 +1,6 @@
+{
+  "model": {"kind": "shiyun", "embedding": 128, "hidden": 256, "layers": 2, "latent": 64, "dropout": 0.2},
+  "batch_size": 256, "learning_rate": 0.0003, "epochs": 60, "patience": 12,
+  "weight_decay": 0.01, "clip": 1.0, "seed": 20261128, "cpu_threads": 4,
+  "latent_fraction": 0.65, "word_dropout": 0.25, "beta": 0.02, "kl_warmup": 10
+}
