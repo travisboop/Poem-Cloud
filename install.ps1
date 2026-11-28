@@ -4,6 +4,9 @@ $ErrorActionPreference = 'Stop'
 function Install-Shiyun {
     if ($env:OS -ne 'Windows_NT') { throw 'On macOS/Linux, please use install.sh.' }
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    # Decode native uv/Python output as UTF-8, including non-ASCII install paths.
+    [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+    $OutputEncoding = [Console]::OutputEncoding
     if (-not $env:SHIYUN_HOME) { $env:SHIYUN_HOME = Join-Path $env:LOCALAPPDATA 'Shiyun' }
     $installDir = [IO.Path]::GetFullPath($env:SHIYUN_HOME)
     $env:SHIYUN_HOME = $installDir

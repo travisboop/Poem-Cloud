@@ -7,8 +7,8 @@
       "sha256": "e344030555cf9b4b069aa18ede955689f9cadfba78f8ae6b84facb8f98abb8cd"
     },
     ".github/workflows/install.yml": {
-      "bytes": 1794,
-      "sha256": "11783b31312399b5a1c3dc42724d682c2dbffc199b053308326f2d390ac969ff"
+      "bytes": 1980,
+      "sha256": "df688849e6ca57131561879d6473ee3a0c0439e9e6b5a147e1a9f76a26124df9"
     },
     ".gitignore": {
       "bytes": 403,
@@ -103,8 +103,8 @@
       "sha256": "e1da41751969b0c6809a4e4ea9f7522776fddc61af7f53388b2b1bd0df241f6e"
     },
     "install.ps1": {
-      "bytes": 2464,
-      "sha256": "601f1522544a359bb091dbe72301e8f9ba137d2a3bfc5a53d853f7de0f074621"
+      "bytes": 2666,
+      "sha256": "67fa92160d726f5535cff16aa490fb1df22e282f0b767d78f63876ea669296c0"
     },
     "install.sh": {
       "bytes": 2206,
