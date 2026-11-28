@@ -112,9 +112,10 @@ def write_launchers(home, python, application):
     # Python 入口使用绝对路径，支持中文/空格目录，也不依赖调用者的工作目录。
     launch = home / "launch.py"
     launch.write_text(
-        "import os, sys\n"
-        + f"os.chdir({str(application)!r})\n"
-        + f"os.execv({str(python)!r}, [{str(python)!r}, '-X', 'utf8', 'app.py', *sys.argv[1:]])\n",
+        "import subprocess, sys\n"
+        + "try:\n"
+        + f"    raise SystemExit(subprocess.call([{str(python)!r}, '-X', 'utf8', 'app.py', *sys.argv[1:]], cwd={str(application)!r}))\n"
+        + "except KeyboardInterrupt:\n    pass\n",
         encoding="utf-8",
     )
     if sys.platform == "win32":
@@ -123,7 +124,9 @@ def write_launchers(home, python, application):
         interpreter = str(python).replace("%", "%%")
         text = ('@echo off\r\nsetlocal DisableDelayedExpansion\r\nchcp 65001 >nul\r\n'
                 f'"{interpreter}" -X utf8 "%~dp0launch.py" %*\r\n'
-                'if errorlevel 1 pause\r\n')
+                'set "shiyun_result=%errorlevel%"\r\n'
+                'if not "%shiyun_result%"=="0" pause\r\n'
+                'exit /b %shiyun_result%\r\n')
         shortcut.write_bytes(text.encode("utf-8"))
     else:
         shortcut = home / ("启动诗云.command" if sys.platform == "darwin" else "启动诗云.sh")

@@ -383,8 +383,8 @@
       "sha256": "a9abd285a1ce602868c287d5b080a0ab419dbaa44e02c6047efaa018df4beab6"
     },
     "scripts/install.py": {
-      "bytes": 9683,
-      "sha256": "9838ebe7107b8ddd7b39a4cddfc396ed54851bf751fe8dce74aca4e0528f8e1d"
+      "bytes": 9867,
+      "sha256": "843b68af4a600ddd3040a4eeb036eae01d0e7ae91e7eaa7a52719fe316b9f529"
     },
     "scripts/latent_diagnostics.py": {
       "bytes": 2332,
